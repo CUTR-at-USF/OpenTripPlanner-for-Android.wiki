@@ -1,9 +1,22 @@
-This project is an open-source Android client for the [OpenTripPlanner project](http://www.opentripplanner.org).  It is designed to interface with any OpenTripPlanner server via the [RESTful API](http://www.opentripplanner.org/apidoc/).
+This project is an open-source Android client for the [OpenTripPlanner project](http://www.opentripplanner.org).  It is designed to interface with any OpenTripPlanner server via the [OTP RESTful API](http://www.opentripplanner.org/apidoc/), implemented in the OTP _opentripplanner-api-webapp_ project.
 
-A list of public OTP servers is kept in the [OTP Server Directory](https://docs.google.com/spreadsheet/ccc?key=0AgWy8ujaGosCdDhxTC04cUZNeHo0eGFBQTBpU2dxN0E&hl=en_US&authkey=CK-H__IP#gid=1), and all mobile clients will be able to plan trips automatically using whichever server is appropriate for their current location.
+A list of public OTP servers is kept in the [OTP Server Directory](https://docs.google.com/spreadsheet/ccc?key=0AgWy8ujaGosCdDhxTC04cUZNeHo0eGFBQTBpU2dxN0E&hl=en_US&authkey=CK-H__IP#gid=1) (A Google Docs Spreadsheet), and all mobile clients will be able to plan trips automatically using whichever server is appropriate for their current location.  Please contact Sean Barbeau at barbeau@cutr.usf.edu if you'd like to add your OTP server to the directory.
 
 ##Current features
-TODO - fill in current features
+* Receive trip plans from OTP server and draw path on map
+* Draggable markers for start/end locations
+* Sliding panels to maximize screen space
+* Map with multi-touch support and various tile providers
+* Can provide a custom URL to any OTP API
+* GPS is _not_ required for trip planning
+* Options to change wheelchair accessibility, max walk distance, map tile provider, etc
 
 ##Planned features
-Real-time navigation features are planned.
+* Finish displaying directions in sliding panel
+* Add elevation graph
+* Geo-coding
+* Auto detection of proper OTP server based on geographic extents metadata from Google Docs directory
+* Real-time navigation support, including auto-rerouting
+* Text-to-Speech directions
+* Feedback form for Android client maintainer or to particular OTP server maintainer
+* Text localization
