@@ -1,4 +1,4 @@
-##OpenTripPlanner for Android
+# OpenTripPlanner for Android
 
 This project is an open-source Android client for the [OpenTripPlanner project](http://www.opentripplanner.org).  It is designed to interface with any OpenTripPlanner server via the [OTP RESTful API](http://www.opentripplanner.org/apidoc/), implemented in the OTP _opentripplanner-api-webapp_ project.
 
