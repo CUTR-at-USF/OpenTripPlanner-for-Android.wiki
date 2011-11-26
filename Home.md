@@ -24,3 +24,6 @@ A list of public OTP servers is kept in the [OTP Server Directory](https://docs.
 * Text-to-Speech directions
 * Feedback form for Android client maintainer or to particular OTP server maintainer
 * Text localization
+
+###Presentations
+Check out a [presentation](https://docs.google.com/leaf?id=0B8oU647elPShNWI2NDA4NzEtMjNmZC00MTczLTg4YTAtZWExMzMwNmU0NTU3&hl=en_US&pli=1) about this app from the 2011 OpenTripPlanner Workshop in Portland, Oregon (starting on slide 33).
