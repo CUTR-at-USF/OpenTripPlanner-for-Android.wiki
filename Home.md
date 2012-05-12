@@ -14,11 +14,11 @@ A list of public OTP servers is kept in the [OTP Server Directory](https://docs.
 * Can provide a custom URL to any OTP API
 * GPS is _not_ required for trip planning
 * Options to change wheelchair accessibility, max walk distance, map tile provider, etc
+* Geo-coding
+* Display directions on separate screen
 
 ##Planned features
-* Finish displaying directions in sliding panel
 * Add elevation graph
-* Geo-coding
 * Auto detection of proper OTP server based on geographic extents metadata from Google Docs directory
 * Real-time navigation support, including auto-rerouting
 * Text-to-Speech directions
