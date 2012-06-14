@@ -1,6 +1,6 @@
 #OpenTripPlanner for Android
 
-<img src="https://github.com/marchica/OpenTripPlanner-for-Android/wiki/OTPAndroidRobot.png" width="124" height="148" align=right />
+<img src="https://github.com/CUTR-at-USF/OpenTripPlanner-for-Android/wiki/OTPAndroidRobot.png" width="124" height="148" align=right />
 
 This project is an open-source Android client for the [OpenTripPlanner project](http://www.opentripplanner.org).  It is designed to interface with any OpenTripPlanner server via the [OTP RESTful API](http://www.opentripplanner.org/apidoc/), implemented in the OTP _opentripplanner-api-webapp_ project.
 
@@ -9,6 +9,7 @@ A list of public OTP servers is kept in the [OTP Server Directory](https://docs.
 ##Currently implemented features
 * Receive trip plans from OTP server and draw path on map
 * Draggable markers for start/end locations
+<img src="https://github.com/CUTR-at-USF/OpenTripPlanner-for-Android/wiki/OTP_Android_screenshots.png" width="283" height="490" align=right />
 * Sliding panels to maximize screen space
 * Map with multi-touch support and various tile providers
 * Can provide a custom URL to any OTP API
@@ -16,8 +17,6 @@ A list of public OTP servers is kept in the [OTP Server Directory](https://docs.
 * Options to change wheelchair accessibility, max walk distance, map tile provider, etc
 * Geo-coding
 * Display directions on separate screen
-
-<img src="https://github.com/marchica/OpenTripPlanner-for-Android/wiki/OTP_Android_screenshots.png" width="283" height="490" align=right />
 
 ##Planned features
 * Add elevation graph
