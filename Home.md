@@ -8,8 +8,8 @@ A list of public OTP servers is kept in the [OTP Server Directory](https://docs.
 
 ##Currently implemented features
 * Receive trip plans from OTP server and draw path on map
-* Draggable markers for start/end locations
 <img src="https://github.com/CUTR-at-USF/OpenTripPlanner-for-Android/wiki/OTP_Android_screenshots.png" width="283" height="490" align=right />
+* Draggable markers for start/end locations
 * Sliding panels to maximize screen space
 * Map with multi-touch support and various tile providers
 * Can provide a custom URL to any OTP API
