@@ -7,23 +7,21 @@ This project is an open-source Android client for the [OpenTripPlanner project](
 A list of public OTP servers is kept in the [OTP Server Directory](https://docs.google.com/spreadsheet/ccc?key=0AgWy8ujaGosCdDhxTC04cUZNeHo0eGFBQTBpU2dxN0E&hl=en_US&authkey=CK-H__IP#gid=1) (a Google Docs spreadsheet), and all mobile clients will be able to plan trips automatically using whichever server is appropriate for their current location.  Please contact Sean Barbeau at barbeau@cutr dot usf.edu if you'd like to add your OTP server to the directory.
 
 ##Currently implemented features
-* Receive trip plans from OTP server and draw path on map
+* Receive trip plans from OTP server and draw path on map (GPS is _not_ required for trip planning)
 <img src="https://github.com/CUTR-at-USF/OpenTripPlanner-for-Android/wiki/OTP_Android_screenshots.png" width="283" height="490" align=right />
+* Auto detection of proper OTP server based on geographic extents metadata from Google Docs directory (Can also use a custom URL to any OTP API)
 * Draggable markers for start/end locations
 * Sliding panels to maximize screen space
 * Map with multi-touch support and various tile providers
-* Can provide a custom URL to any OTP API
-* GPS is _not_ required for trip planning
 * Options to change wheelchair accessibility, max walk distance, map tile provider, etc
-* Geo-coding
+* Point-of-Interest search, including geo-coding
 * Display directions on separate screen
+* Feedback form for Android client maintainer or to particular OTP server maintainer
 
 ##Planned features
 * Add elevation graph
-* Auto detection of proper OTP server based on geographic extents metadata from Google Docs directory
 * Real-time navigation support, including auto-rerouting
 * Text-to-Speech directions
-* Feedback form for Android client maintainer or to particular OTP server maintainer
 * Text localization
 
 ###Presentations
