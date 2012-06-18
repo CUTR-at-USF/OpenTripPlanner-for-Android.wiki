@@ -13,7 +13,7 @@ A list of public OTP servers is kept in the [OTP Server Directory](https://docs.
 * Draggable markers for start/end locations
 * Sliding panels to maximize screen space
 * Map with multi-touch support and various tile providers
-* Options to change wheelchair accessibility, max walk distance, map tile provider, etc
+* Options to change wheelchair accessibility, max walk distance, etc.
 * Point-of-Interest search, including geo-coding
 * Display directions on separate screen
 * Feedback form for Android client maintainer or to particular OTP server maintainer
