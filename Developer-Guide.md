@@ -8,9 +8,13 @@ Next, we suggest you use [Eclipse](http://www.eclipse.org/downloads/) for an IDE
 
 ## Getting the code
 
-The OTP Android app code is versioned using Git, so you can use your favorite Git client or the [Eclipse Git Plugin "EGit"](http://www.eclipse.org/egit/download/) to clone the OTP Android repository from this URL:
+The OTP Android app code is versioned using Git, so you can use your favorite Git client or the [Eclipse Git Plugin "EGit"](http://www.eclipse.org/egit/download/) to clone the OTP Android repository
+
+Here's our Github repo:
 
 `https://github.com/CUTR-at-USF/OpenTripPlanner-for-Android.git`
+
+If you plan on submitting improvements, we suggest you fork our project (instead of cloning our repo directly) and work off of your forked repo so you can commit to your own OTP Android repository and use Github's Pull Request feature to submit improvements for our review.
 
 ## Building the project
 
