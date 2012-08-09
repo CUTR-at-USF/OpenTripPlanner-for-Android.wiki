@@ -18,9 +18,9 @@ Use the normal Eclipse "Clean and build" process."  Yup, its that easy!
 
 ## Setting up your own Google Places API key
 
-To use the Google Places API, you need a developer key.  This key should be your own private key, so by default we don't include a key in the repository.
+To use the [Google Places API](https://developers.google.com/places/documentation/), you need a developer key.  This key should be your own private key, so by default we don't include a key in the repository.
 
-To add your own key, create a text file “res/raw/googleplaceskey.txt” in the Android project that contains only your developer key in plain text.  The app will [check for this key file](https://github.com/CUTR-at-USF/OpenTripPlanner-for-Android/blob/master/src/edu/usf/cutr/opentripplanner/android/tasks/OTPGeocoding.java#L150) when using the Google Places API, and if the key exists it will use it.
+To add your own key, create a text file “res/raw/googleplaceskey.txt” in the Android project that contains only your developer key in plain text.  The app will [check for this key file](https://github.com/CUTR-at-USF/OpenTripPlanner-for-Android/blob/master/src/edu/usf/cutr/opentripplanner/android/tasks/OTPGeocoding.java#L150) when using the Google Places API, and if the key exists the app will use it.
 
 ## Troubleshooting
 
