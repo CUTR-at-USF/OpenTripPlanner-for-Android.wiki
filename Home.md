@@ -7,9 +7,9 @@ This project is an open-source Android client for the [OpenTripPlanner project](
 A list of public OTP servers is kept in the [OTP Server Directory](https://docs.google.com/spreadsheet/ccc?key=0AgWy8ujaGosCdDhxTC04cUZNeHo0eGFBQTBpU2dxN0E&hl=en_US&authkey=CK-H__IP#gid=1) (a Google Docs spreadsheet), and all mobile clients will be able to plan trips automatically using whichever server is appropriate for their current location.  Please contact Sean Barbeau at barbeau@cutr dot usf.edu if you'd like to add your OTP server to the directory.
 
 ##Currently implemented features
-* Request and receive trip plans from any OTP server
+* Plan trips via bus, bike, and walk that are linked together using any OTP server
 <img src="https://github.com/CUTR-at-USF/OpenTripPlanner-for-Android/wiki/OTP_Android_screenshots.png" width="283" height="490" align=right />
-* Draw path on map with multi-touch support and various tile providers
+* Draw path on map with multi-touch support and various map tile providers
 * Display list of directions on separate screen
 * Draggable markers for start/end locations
 * Sliding panels to maximize screen space
