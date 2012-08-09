@@ -27,7 +27,7 @@ A list of public OTP servers is kept in the [OTP Server Directory](https://docs.
 ###Presentations
 Check out a [presentation](https://docs.google.com/leaf?id=0B8oU647elPShNWI2NDA4NzEtMjNmZC00MTczLTg4YTAtZWExMzMwNmU0NTU3&hl=en_US&pli=1) about this app from the 2011 OpenTripPlanner Workshop in Portland, Oregon (starting on slide 33).
 
-### Developers
+## Developers
 If you'd like to get your own version of the app working based on the source code, check out our [Developer Guide page](https://github.com/CUTR-at-USF/OpenTripPlanner-for-Android/wiki/Developer-Guide).
 
 We'd love to work with other developers who might be interested in knocking off one or two of the above planned features.  Please let us know if you're interested in helping out by emailing Sean Barbeau at barbeau@cutr dot usf.edu.
