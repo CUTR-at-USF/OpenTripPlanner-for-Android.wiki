@@ -18,7 +18,7 @@ If you plan on submitting improvements, we suggest you fork our project (instead
 
 ## Building the project
 
-Use the normal Eclipse "Clean and build" process."  Yup, its that easy!
+Use the normal Eclipse "Clean and build" process.  Yup, its that easy!
 
 ## Setting up your own Google Places API key
 
