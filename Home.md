@@ -9,14 +9,15 @@ A list of public OTP servers is kept in the [OTP Server Directory](https://docs.
 ##Currently implemented features
 * Plan trips via bus, bike, and walk that are linked together using any OTP server
 <img src="https://github.com/CUTR-at-USF/OpenTripPlanner-for-Android/wiki/OTP_Android_screenshots.png" width="283" height="490" align=right />
-* Draw path on map with multi-touch support and various map tile providers
-* Display list of directions on separate screen
 * Draggable markers for start/end locations
-* Sliding panels to maximize screen space
+* Draw path on map with different colors for different modes
+* Map multi-touch support
+* Display list of directions on separate screen
+* Options for various map tile providers
+* Options for various Point-of-Interest search, including geo-coding, providers
 * Auto detection of proper OTP server based on geographic extents metadata from Google Docs directory (Can also use a custom URL to any OTP API)
 * Options to change wheelchair accessibility, max walk distance, etc.
-* Point-of-Interest search, including geo-coding
-* Feedback form for Android client maintainer or to particular OTP server maintainer
+* Feedback email for Android client maintainer or to particular OTP server maintainer
 
 ##Planned features
 * Add map markers for transitioning modes, to show info for the next mode when tapped.
