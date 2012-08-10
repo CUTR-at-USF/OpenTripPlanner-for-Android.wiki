@@ -26,6 +26,10 @@ To use the [Google Places API](https://developers.google.com/places/documentatio
 
 To add your own key, create a text file “res/raw/googleplaceskey.txt” in the Android project that contains only your developer key in plain text.  The app will [check for this key file](https://github.com/CUTR-at-USF/OpenTripPlanner-for-Android/blob/master/src/edu/usf/cutr/opentripplanner/android/tasks/OTPGeocoding.java#L150) when using the Google Places API, and if the key exists the app will use it.
 
+## Updating the mobile REST API interface
+
+We separate the mobile REST API interface code into a different project.  Check out the [OTP Java Client project](https://github.com/CUTR-at-USF/OTP-Java-Client/wiki) for more information about the mobile REST API code.
+
 ## Troubleshooting
 
 If you hit a compilation problem in Eclipse, we recommend cleaning your application, then shutting down Eclipse.  Restart Eclipse, and then build the project.  This solves most issues.
