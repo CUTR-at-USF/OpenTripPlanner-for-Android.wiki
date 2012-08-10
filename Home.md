@@ -10,6 +10,8 @@ A list of public OTP servers is kept in the [OTP Server Directory](https://docs.
 
 Download the app via the [Google Play store](https://play.google.com/store/apps/details?id=edu.usf.cutr.opentripplanner.android).
 
+[![Google Play logo](http://www.android.com/images/brand/android_app_on_play_logo_large.png)](https://play.google.com/store/apps/details?id=edu.usf.cutr.opentripplanner.android)
+
 ##Currently implemented features
 * Plan trips via bus, bike, and walk that are linked together using any OTP server
 <img src="https://github.com/CUTR-at-USF/OpenTripPlanner-for-Android/wiki/OTP_Android_screenshots.png" width="283" height="490" align=right />
