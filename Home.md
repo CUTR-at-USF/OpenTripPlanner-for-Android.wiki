@@ -19,7 +19,7 @@ A list of public OTP servers is kept in the [OTP Server Directory](https://docs.
 * Feedback form for Android client maintainer or to particular OTP server maintainer
 
 ##Planned features
-* Add map markers for transitioning modes
+* Add map markers for transitioning modes, to show info for the next mode when tapped.
 * Add elevation graph
 * Real-time navigation support, including auto-rerouting
 * Text-to-Speech directions
