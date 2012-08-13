@@ -26,6 +26,7 @@ Download the app via the [Google Play store](https://play.google.com/store/apps/
 * Feedback email for Android client maintainer or to particular OTP server maintainer
 
 ##Planned features
+* Add versioning support for the REST API, so the app can communicate with multiple versions of the server REST API interface
 * Add map markers for transitioning modes, to show info for the next mode when tapped.
 * Add elevation graph
 * Real-time navigation support, including auto-rerouting
