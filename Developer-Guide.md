@@ -42,6 +42,6 @@ To add your own key, create a text file “res/raw/googleplaceskey.txt” in the
 
 We separate the mobile REST API interface code into a different project.  Check out the [OTP Java Client project](https://github.com/CUTR-at-USF/OTP-Java-Client/wiki) for more information about the mobile REST API code.
 
-### Troubleshooting
+## Troubleshooting
 
 If you hit a compilation problem in Eclipse, we recommend cleaning your application, then shutting down Eclipse.  Restart Eclipse, and then build the project.  This solves most issues.
