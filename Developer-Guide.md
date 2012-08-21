@@ -20,6 +20,15 @@ If you plan on submitting improvements, we suggest you fork our project (instead
 
 Use the normal Eclipse "Clean and build" process.  Then, run the Android project on your device or an Android emulator.  Yup, its that easy!
 
+## Components
+
+Here's a list of some components that are used in the functions of the OTP for Android app:
+
+* [OSM Droid](http://code.google.com/p/osmdroid/) - Used for the map tiles and map overlays.
+* [Google Places API](https://developers.google.com/places/documentation/) - Used for point-of-interest search
+* [OTP Java Client project](https://github.com/CUTR-at-USF/OTP-Java-Client/wiki) - handles the serialization of REST API requests to the OTP server, and the deserialization of REST API responses from the OTP server.
+* [OTP Server Directory (a Google Docs spreadsheet)](https://docs.google.com/spreadsheet/ccc?key=0AgWy8ujaGosCdDhxTC04cUZNeHo0eGFBQTBpU2dxN0E&hl=en_US&authkey=CK-H__IP#gid=1) - maintains the centralized list of OTP Server deployments and their coverage areas, so the client knows which OTP server it should communicate with
+
 ## Customization
 
 ### Setting up your own Google Places API key
