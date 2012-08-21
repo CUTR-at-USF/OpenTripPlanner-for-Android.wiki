@@ -1,12 +1,12 @@
 This page contains instructions for configuring and building the OpenTripPlanner Android app from the source code.
 
-## Getting Started
+### Getting Started
 
 First, you'll need a JDK installed.  We recommend [JDK 1.6](http://www.oracle.com/technetwork/java/javase/downloads/index.html).
 
 Next, we suggest you use [Eclipse](http://www.eclipse.org/downloads/) for an IDE (The "EE" version is suggested).  You'll also need the [Android SDK](http://developer.android.com/sdk/installing/index.html), and finally the [Eclipse Android plugins](http://developer.android.com/sdk/installing/installing-adt.html).  Follow the instructions at the above linked pages to set up Eclipse and the Android SDK and plugin.
 
-## Getting the code
+### Getting the code
 
 The OTP Android app code is versioned using Git, so you can use your favorite Git client or the [Eclipse Git Plugin "EGit"](http://www.eclipse.org/egit/download/) to clone the OTP Android repository
 
@@ -16,11 +16,11 @@ Here's our Github repo:
 
 If you plan on submitting improvements, we suggest you fork our project (instead of cloning our repo directly) and work off of your forked repo so you can commit to your own OTP Android repository and use Github's Pull Request feature to submit improvements for our review.
 
-## Building and running the project
+### Building and running the project
 
 Use the normal Eclipse "Clean and build" process.  Then, run the Android project on your device or an Android emulator.  Yup, its that easy!
 
-## Components
+### Components
 
 Here's a list of some components that are used in the functions of the OTP for Android app:
 
@@ -29,18 +29,18 @@ Here's a list of some components that are used in the functions of the OTP for A
 * [OTP Java Client project](https://github.com/CUTR-at-USF/OTP-Java-Client/wiki) - handles the serialization of REST API requests to the OTP server, and the deserialization of REST API responses from the OTP server.
 * [OTP Server Directory (a Google Docs spreadsheet)](https://docs.google.com/spreadsheet/ccc?key=0AgWy8ujaGosCdDhxTC04cUZNeHo0eGFBQTBpU2dxN0E&hl=en_US&authkey=CK-H__IP#gid=1) - maintains the centralized list of OTP Server deployments and their coverage areas, so the client knows which OTP server it should communicate with
 
-## Customization
+### Customization
 
-### Setting up your own Google Places API key
+#### Setting up your own Google Places API key
 
 To use the [Google Places API](https://developers.google.com/places/documentation/), you need a developer key.  This key should be your own private key, so by default we don't include a key in the repository.
 
 To add your own key, create a text file “res/raw/googleplaceskey.txt” in the Android project that contains only your developer key in plain text.  The app will [check for this key file](https://github.com/CUTR-at-USF/OpenTripPlanner-for-Android/blob/master/src/edu/usf/cutr/opentripplanner/android/tasks/OTPGeocoding.java#L150) when using the Google Places API, and if the key exists the app will use it.
 
-### Updating the mobile REST API interface
+#### Updating the mobile REST API interface
 
 We separate the mobile REST API interface code into a different project.  Check out the [OTP Java Client project](https://github.com/CUTR-at-USF/OTP-Java-Client/wiki) for more information about the mobile REST API code.
 
-## Troubleshooting
+### Troubleshooting
 
 If you hit a compilation problem in Eclipse, we recommend cleaning your application, then shutting down Eclipse.  Restart Eclipse, and then build the project.  This solves most issues.
