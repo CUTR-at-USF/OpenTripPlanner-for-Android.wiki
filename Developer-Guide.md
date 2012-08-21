@@ -1,6 +1,6 @@
 This page contains instructions for configuring and building the OpenTripPlanner Android app from the source code.
 
-### Getting Started
+## Getting Started
 
 First, you'll need a JDK installed.  We recommend [JDK 1.6](http://www.oracle.com/technetwork/java/javase/downloads/index.html).
 
@@ -30,7 +30,7 @@ Here's a list of some components that are used in the functionality of the OTP f
 * [Google Places API](https://developers.google.com/places/documentation/) - Used for point-of-interest search.  Provides rich results based on Google's database for areas such as the U.S. Requires a developer key (see Customization section below).
 * [Nominatim](http://wiki.openstreetmap.org/wiki/Nominatim) - Also used for point-of-interest search.  Provides results for points-of-interest that are recorded in [OpenStreetMap](http://www.openstreetmap.org/), which may provide more information than Google Places API for international locations (depending on the quality of Google Maps in the area).
 
-### Customization
+## Customization
 
 #### Setting up your own Google Places API key
 
