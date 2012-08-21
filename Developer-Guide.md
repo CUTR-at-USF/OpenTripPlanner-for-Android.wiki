@@ -26,7 +26,7 @@ Here's a list of some components that are used in the functionality of the OTP f
 
 * [OSM Droid](http://code.google.com/p/osmdroid/) - Used for the map tiles and map overlays.
 * [OTP Java Client project](https://github.com/CUTR-at-USF/OTP-Java-Client/wiki) - handles the serialization of REST API requests to the OTP server, and the deserialization of REST API responses from the OTP server.
-* [OTP Server Directory (a Google Docs spreadsheet)](https://docs.google.com/spreadsheet/ccc?key=0AgWy8ujaGosCdDhxTC04cUZNeHo0eGFBQTBpU2dxN0E&hl=en_US&authkey=CK-H__IP#gid=1) - maintains the centralized list of OTP Server deployments and their coverage areas, so the client knows which OTP server it should communicate with
+* [OTP Server Directory (a Google Docs spreadsheet)](https://docs.google.com/spreadsheet/ccc?key=0AgWy8ujaGosCdDhxTC04cUZNeHo0eGFBQTBpU2dxN0E&hl=en_US&authkey=CK-H__IP#gid=1) - maintains the centralized list of OTP Server deployments and their coverage areas, so the client knows which OTP server it should communicate with.
 * [Google Places API](https://developers.google.com/places/documentation/) - Used for point-of-interest search.  Provides rich results based on Google's database for areas such as the U.S. Requires a developer key (see Customization section below).
 * [Nominatim](http://wiki.openstreetmap.org/wiki/Nominatim) - Also used for point-of-interest search.  Provides results for points-of-interest that are recorded in [OpenStreetMap](http://www.openstreetmap.org/), which may provide more information than Google Places API for international locations (depending on the quality of Google Maps in the area).
 
