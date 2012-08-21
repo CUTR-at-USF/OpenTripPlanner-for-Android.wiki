@@ -22,7 +22,7 @@ Use the normal Eclipse "Clean and build" process.  Then, run the Android project
 
 ### Components
 
-Here's a list of some components that are used in the functions of the OTP for Android app:
+Here's a list of some components that are used in the functionality of the OTP for Android app:
 
 * [OSM Droid](http://code.google.com/p/osmdroid/) - Used for the map tiles and map overlays.
 * [OTP Java Client project](https://github.com/CUTR-at-USF/OTP-Java-Client/wiki) - handles the serialization of REST API requests to the OTP server, and the deserialization of REST API responses from the OTP server.
