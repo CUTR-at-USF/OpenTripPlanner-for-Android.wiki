@@ -28,7 +28,9 @@ If you plan on submitting improvements, we suggest you fork our project (instead
 
 ### Building and running the project
 
-Use the normal Eclipse "Clean and build" process.  Then, run the Android project on your device or an Android emulator.  Yup, its that easy!
+You'll need your own [Google Places API](https://developers.google.com/places/documentation/) key to point-of-interest search.  Follow the "Setting up your own Google Places API key" directions in the next section to set up your key.
+
+After you've set up your Google Places API key, use the normal Eclipse "Clean and build" process.  Then, run the Android project on your device or an Android emulator.  Yup, its that easy!
 
 ## Customization
 
