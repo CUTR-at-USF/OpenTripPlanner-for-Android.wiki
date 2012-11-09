@@ -10,8 +10,6 @@ Before diving into the source, its helpful to understand the different pieces th
 * [Google Places API](https://developers.google.com/places/documentation/) - Used for point-of-interest search.  Provides rich results based on Google's database for areas such as the U.S. Requires a developer key (see Customization section below).
 * [Nominatim](http://wiki.openstreetmap.org/wiki/Nominatim) - Also used for point-of-interest search.  Provides results for points-of-interest that are recorded in [OpenStreetMap](http://www.openstreetmap.org/), which may provide more information than Google Places API for international locations (depending on the quality of Google Maps in the area).
 
-JAR files for all of these libraries are included in the `libs` folder of the OTP for Android project.
-
 ## Getting Started
 
 First, you'll need a JDK installed.  We recommend [JDK 1.6](http://www.oracle.com/technetwork/java/javase/downloads/index.html).
@@ -31,6 +29,8 @@ If you plan on submitting improvements, we suggest you fork our project (instead
 ### Building and running the project
 
 You'll need your own [Google Places API](https://developers.google.com/places/documentation/) key to point-of-interest search.  Follow the "Setting up your own Google Places API key" directions in the next section to set up your key.
+
+JAR files for the libraries are included in the `libs` folder of the OTP for Android project, so you shouldn't need to do anything manually to include any dependencies.
 
 After you've set up your Google Places API key, use the normal Eclipse "Clean and build" process.  Then, run the Android project on your device or an Android emulator.  Yup, its that easy!
 
