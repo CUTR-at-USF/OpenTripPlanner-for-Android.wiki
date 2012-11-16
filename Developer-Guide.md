@@ -14,7 +14,7 @@ Before diving into the source, its helpful to understand the different pieces th
 
 First, you'll need a JDK installed.  We recommend [JDK 1.6](http://www.oracle.com/technetwork/java/javase/downloads/index.html).
 
-Next, we suggest you use [Eclipse](http://www.eclipse.org/downloads/) for an IDE (The "EE" version is suggested).  You'll also need the [Android SDK](http://developer.android.com/sdk/installing/index.html), and finally the [Eclipse Android plugins](http://developer.android.com/sdk/installing/installing-adt.html).  Follow the instructions at the above linked pages to set up Eclipse and the Android SDK and plugin.
+Next, we suggest you use [Eclipse](http://www.eclipse.org/downloads/) for an IDE (The "EE" version is suggested).  You'll also need the [Android SDK](http://developer.android.com/sdk/index.html) and [Android Plugin for Eclipse](http://developer.android.com/sdk/installing/installing-adt.html).  Libraries and dependencies are managed using [Maven] (http://eclipse.org/m2e/).  Note that you'll need to install the [m2e Android Maven plugin](http://rgladwell.github.com/m2e-android/) in Eclipse.
 
 ### Getting the code
 
@@ -26,11 +26,11 @@ Here's our Github repo:
 
 If you plan on submitting improvements, we suggest you fork our project (instead of cloning our repo directly) and work off of your forked repo so you can commit to your own OTP Android repository and use Github's Pull Request feature to submit improvements for our review.
 
+Then, in Eclipse do "File->Import->Maven->Existing Maven Projects", and point to the directory where you cloned the repo.
+
 ### Building and running the project
 
 You'll need your own [Google Places API](https://developers.google.com/places/documentation/) key to point-of-interest search.  Follow the "Setting up your own Google Places API key" directions in the next section to set up your key.
-
-JAR files for the libraries are included in the `libs` folder of the OTP for Android project, so you shouldn't need to do anything manually to include any dependencies.
 
 After you've set up your Google Places API key, use the normal Eclipse "Clean and build" process.  Then, run the Android project on your device or an Android emulator.  Yup, its that easy!
 
