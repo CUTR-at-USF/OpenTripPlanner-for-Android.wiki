@@ -42,6 +42,43 @@ To use the [Google Places API](https://developers.google.com/places/documentatio
 
 To add your own key, create a text file “res/raw/googleplaceskey.txt” in the Android project that contains only your developer key in plain text.  The app will [check for this key file](https://github.com/CUTR-at-USF/OpenTripPlanner-for-Android/blob/master/src/edu/usf/cutr/opentripplanner/android/tasks/OTPGeocoding.java#L150) when using the Google Places API, and if the key exists the app will use it.
 
+#### Testing the app with your own OTP Server
+
+Due to compatibility issues trying to simultaneously support older versions of the OTP REST API (v0.7.X) simultaneously with newer versions, so we suggest that OTP server versions be v0.9.1 or higher to work with the OTP Android app.  In OTP v0.9.0 and higher, you can check your OTP server version number using the serverInfo REST API method.
+
+For example:
+`http://rtp.trimet.org/opentripplanner-api-webapp/ws/serverinfo`
+
+…which gives a result such as:
+
+~~~
+<serverInfo>
+<serverVersion>
+<version>0.9.1-SNAPSHOT</version>
+<major>0</major>
+<minor>9</minor>
+<incremental>1</incremental>
+<qualifier>SNAPSHOT</qualifier>
+<commit>de91d05ef4bff7d22ef0b3bec8991625b3b2c797</commit>
+</serverVersion>
+<cpuName>Intel(R) Xeon(R) CPU X5660 @ 2.80GHz</cpuName>
+<nCores>24</nCores>
+</serverInfo>
+
+~~~
+
+In OTP v0.8.0 and lower, this REST API method doesn't exist.
+
+To get started testing your OTP Server with the Android app, we suggest entering your OTP Server root REST API URL directly into the OTP Android app (see the [OTP Server Directory (a Google Docs spreadsheet)](https://docs.google.com/spreadsheet/ccc?key=0AgWy8ujaGosCdDhxTC04cUZNeHo0eGFBQTBpU2dxN0E&hl=en_US&authkey=CK-H__IP#gid=1) for example root REST API URLs).  To do this, go to the "Settings" menu in the app and uncheck "Auto Detect OTP Server".  Then click on "Custom Server URL", and enter the root URL for your OTP REST API (e.g., `http://opentripplanner.usf.edu/opentripplanner-api-webapp/ws`).  Plan a few trips to verify that you see a path on the screen from the origin to destination, and that if you tap on the small "directions" icon in the lower-left corner of the screen you see a list of written directions.
+
+Once you've confirmed that this works, then we can add your OTP server to the [OTP Server Directory (a Google Docs spreadsheet)](https://docs.google.com/spreadsheet/ccc?key=0AgWy8ujaGosCdDhxTC04cUZNeHo0eGFBQTBpU2dxN0E&hl=en_US&authkey=CK-H__IP#gid=1) to make it available to regular users of the app.  See the first page of the OTP Server Directory for instructions on adding your OTP Server.
+
+Once your OTP Server is added to the directory, it may take a few minutes to be available in the app.
+
+When starting the app, OTP Android should try to auto-detect the server if your phone is within based on the "Bounds" field in the directory.  If auto-detection doesn't work, you can manually select server.  To force manual server selection, go to "Settings" and uncheck "Auto Detect OTP Server".  Then, click on "Refresh server list" and it should take you back to the main screen and ask you to pick from the server list.  If your server doesn't appear, try waiting a few minutes for the Google Docs spreadsheet to update and try again.
+
+Try planning a few trips from/to locations that are known to work in your normal OTP web UI, and ensure that the app works with your server.  If your server doesn't work with the app, we will have to remove the app from the directory until we can confirm it works.
+
 #### Updating the mobile REST API interface
 
 We separate the Plain Old Java Objects (POJOs) used in the deserialization of the REST API responses into a different project.  Check out the [opentripplanner-pojos project](https://github.com/CUTR-at-USF/opentripplanner-pojos/wiki) for more information about the mobile REST API code.
