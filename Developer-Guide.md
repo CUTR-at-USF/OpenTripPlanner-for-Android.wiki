@@ -71,7 +71,7 @@ In OTP v0.8.0 and lower, this REST API method doesn't exist.
 
 To get started testing your OTP Server with the Android app, we suggest entering your OTP Server root REST API URL directly into the OTP Android app (see the [OTP Server Directory (a Google Docs spreadsheet)](https://docs.google.com/spreadsheet/ccc?key=0AgWy8ujaGosCdDhxTC04cUZNeHo0eGFBQTBpU2dxN0E&hl=en_US&authkey=CK-H__IP#gid=1) for example root REST API URLs).  To do this, go to the "Settings" menu in the app and uncheck "Auto Detect OTP Server".  Then click on "Custom Server URL", and enter the root URL for your OTP REST API (e.g., `http://opentripplanner.usf.edu/opentripplanner-api-webapp/ws`).  Plan a few trips to verify that you see a path on the screen from the origin to destination, and that if you tap on the small "directions" icon in the lower-left corner of the screen you see a list of written directions.
 
-Once you've confirmed that this works, then we can add your OTP server to the [OTP Server Directory (a Google Docs spreadsheet)](https://docs.google.com/spreadsheet/ccc?key=0AgWy8ujaGosCdDhxTC04cUZNeHo0eGFBQTBpU2dxN0E&hl=en_US&authkey=CK-H__IP#gid=1) to make it available to regular users of the app.  See the first page of the OTP Server Directory for instructions on adding your OTP Server.
+Once you've confirmed that this works, then we can add your OTP server to the [OTP Server Directory](https://docs.google.com/spreadsheet/ccc?key=0AgWy8ujaGosCdDhxTC04cUZNeHo0eGFBQTBpU2dxN0E&hl=en_US&authkey=CK-H__IP#gid=1) to make it available to regular users of the app.  See the first page of the OTP Server Directory for instructions on adding your OTP Server.
 
 Once your OTP Server is added to the directory, it may take a few minutes to be available in the app.
 
