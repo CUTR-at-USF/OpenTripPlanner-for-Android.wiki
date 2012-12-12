@@ -44,7 +44,7 @@ To add your own key, create a text file “res/raw/googleplaceskey.txt” in the
 
 #### Testing the app with your own OTP Server
 
-Due to compatibility issues trying to simultaneously support older versions of the OTP REST API (v0.7.X) simultaneously with newer versions, so we suggest that OTP server versions be v0.9.1 or higher to work with the OTP Android app.  In OTP v0.9.0 and higher, you can check your OTP server version number using the serverInfo REST API method.
+Due to compatibility issues trying to simultaneously support older versions of the OTP REST API (v0.7.X) simultaneously with newer versions, we suggest that OTP server versions be v0.9.1 or higher to work with the OTP Android app.  In OTP v0.9.0 and higher, you can check your OTP server version number using the serverInfo REST API method.
 
 For example:
 `http://rtp.trimet.org/opentripplanner-api-webapp/ws/serverinfo`
