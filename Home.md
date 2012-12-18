@@ -26,14 +26,18 @@ See the [Release Notes](https://github.com/CUTR-at-USF/OpenTripPlanner-for-Andro
 * Auto detection of proper OTP server based on geographic extents metadata from Google Docs directory (Can also use a custom URL to any OTP API)
 * Options to change wheelchair accessibility, max walk distance, etc.
 * Feedback email for Android client maintainer or to particular OTP server maintainer
+* Working across multiple OTP server REST API versions
 
 ##Planned features
-* Add versioning support for the REST API, so the app can communicate with multiple versions of the server REST API interface
+* Transition to Android Maps API V2.0
+* Add "bike triangle" support
 * Add map markers for transitioning modes, to show info for the next mode when tapped.
 * Add elevation graph
 * Real-time navigation support, including auto-rerouting
 * Text-to-Speech directions
 * Text localization
+
+See our ["Issues" page](https://github.com/CUTR-at-USF/OpenTripPlanner-for-Android/issues?page=1&state=open) for a full list of planned features, which are label with an "Enhancements" tag.
 
 ###Presentations
 Check out a [presentation](https://docs.google.com/leaf?id=0B8oU647elPShNWI2NDA4NzEtMjNmZC00MTczLTg4YTAtZWExMzMwNmU0NTU3&hl=en_US&pli=1) about this app from the 2011 OpenTripPlanner Workshop in Portland, Oregon (starting on slide 33).
