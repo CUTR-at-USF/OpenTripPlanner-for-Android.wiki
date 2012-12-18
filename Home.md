@@ -29,7 +29,6 @@ See the [Release Notes](https://github.com/CUTR-at-USF/OpenTripPlanner-for-Andro
 * Working across multiple OTP server REST API versions
 
 ##Planned features
-* Transition to Android Maps API V2.0
 * Add "bike triangle" support
 * Add map markers for transitioning modes, to show info for the next mode when tapped.
 * Add elevation graph
