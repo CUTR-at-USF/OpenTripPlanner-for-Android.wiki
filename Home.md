@@ -36,7 +36,7 @@ See the [Release Notes](https://github.com/CUTR-at-USF/OpenTripPlanner-for-Andro
 * Text-to-Speech directions
 * Text localization
 
-See our ["Issues" page](https://github.com/CUTR-at-USF/OpenTripPlanner-for-Android/issues?page=1&state=open) for a full list of planned features, which are label with an "Enhancements" tag.
+See our ["Issues" page](https://github.com/CUTR-at-USF/OpenTripPlanner-for-Android/issues?page=1&state=open) for a full list of planned features, which are labeled with an "Enhancements" tag.
 
 ###Presentations
 Check out a [presentation](https://docs.google.com/leaf?id=0B8oU647elPShNWI2NDA4NzEtMjNmZC00MTczLTg4YTAtZWExMzMwNmU0NTU3&hl=en_US&pli=1) about this app from the 2011 OpenTripPlanner Workshop in Portland, Oregon (starting on slide 33).
