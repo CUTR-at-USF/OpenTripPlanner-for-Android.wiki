@@ -47,3 +47,5 @@ If you'd like to get your own version of the app working based on the source cod
 We'd love to work with other developers who might be interested in knocking off one or two of the above planned features.  Please let us know if you're interested in helping out by emailing Sean Barbeau at barbeau@cutr dot usf.edu.
 
 OpenTripPlanner for Android source code  (i.e., this Github repo) is licensed under the [Apache 2.0 license](http://www.apache.org/licenses/LICENSE-2.0.html).  OTP Android uses classes from the main OTP project to aid in the deserialization of OTP REST API responses.  These classes are maintained in a [separate Github project](https://github.com/CUTR-at-USF/opentripplanner-pojos/wiki), are licensed under the [L-GPL license](http://www.gnu.org/licenses/lgpl-3.0.txt) per the [main OTP project](https://github.com/openplans/OpenTripPlanner/wiki).
+
+Also, please check out the current work being done as part of the [Google Summer of Code 2013 OTP for Android project](https://github.com/CUTR-at-USF/OpenTripPlanner-for-Android/wiki/Google-Summer-of-Code-2013)!
