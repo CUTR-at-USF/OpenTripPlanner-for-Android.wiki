@@ -5,8 +5,13 @@ Code for this project is being maintained in the [GSoc2013 branch](https://githu
 Weekly reports, so far:
 
 https://groups.google.com/d/msg/opentripplanner-dev/2r-19mRSH1Q/0SBZkmEwQlYJ
+
 https://groups.google.com/d/msg/opentripplanner-dev/SyDJ_4NvMhY/ZUMOOqlSbOsJ
+
 https://groups.google.com/d/msg/opentripplanner-dev/_ddV-QUEJrc/0h2uvzQHFIoJ
+
 https://groups.google.com/d/msg/opentripplanner-dev/IhuRECFxrA4/9MTYsCpiABYJ
+
 https://groups.google.com/d/msg/opentripplanner-dev/GEUp-LdU3Wg/WhAq4ZaX8iUJ
+
 https://groups.google.com/d/msg/opentripplanner-dev/rtvIfuiwAFE/-a2YuvGxHSYJ
