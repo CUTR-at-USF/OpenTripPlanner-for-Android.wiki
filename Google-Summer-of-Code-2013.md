@@ -9,3 +9,4 @@ https://groups.google.com/forum/#!searchin/opentripplanner-dev/weekly$20report/o
 https://groups.google.com/forum/#!searchin/opentripplanner-dev/weekly$20report/opentripplanner-dev/_ddV-QUEJrc/0h2uvzQHFIoJ
 https://groups.google.com/forum/#!searchin/opentripplanner-dev/weekly$20report/opentripplanner-dev/IhuRECFxrA4/9MTYsCpiABYJ
 https://groups.google.com/forum/#!searchin/opentripplanner-dev/weekly$20report/opentripplanner-dev/GEUp-LdU3Wg/WhAq4ZaX8iUJ
+https://groups.google.com/forum/#!searchin/opentripplanner-dev/vreixo/opentripplanner-dev/rtvIfuiwAFE/-a2YuvGxHSYJ
