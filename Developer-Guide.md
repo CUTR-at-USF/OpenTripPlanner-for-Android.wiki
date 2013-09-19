@@ -6,7 +6,9 @@ OpenTripPlanner for Android source code  (i.e., this Github repo) is licensed un
 
 Before diving into the source, its helpful to understand the different pieces that help the OTP Android app to function.  Here's a list of some components that are used in the functionality of the OTP for Android app:
 
-* [OSM Droid](http://code.google.com/p/osmdroid/) - Used for the map tiles and map overlays.
+* [Google Play Services](http://developer.android.com/google/play-services/index.html)
+  - Map visualization and interaction.
+  - Retrieve user's location.
 * [OTP POJOs project](https://github.com/CUTR-at-USF/opentripplanner-pojos/wiki) - Defines the objects that are used in the deserialization of REST API responses from the OTP server.  We use [Jackson JSON Processor](http://wiki.fasterxml.com/JacksonHome) to deserialize JSON responses from the server.
 * [OTP Server Directory (a Google Docs spreadsheet)](https://docs.google.com/spreadsheet/ccc?key=0AgWy8ujaGosCdDhxTC04cUZNeHo0eGFBQTBpU2dxN0E&hl=en_US&authkey=CK-H__IP#gid=1) - maintains the centralized list of OTP Server deployments and their coverage areas, so the app knows which OTP server it should communicate with to plan trips based on the user's location.
 * [Google Places API](https://developers.google.com/places/documentation/) - Used for point-of-interest search.  Provides rich results based on Google's database for areas such as the U.S. Requires a developer key (see Customization section below).
@@ -34,7 +36,14 @@ Then, in Eclipse do "File->Import->Maven->Existing Maven Projects", and point to
 
 You'll need your own [Google Places API](https://developers.google.com/places/documentation/) key to point-of-interest search.  Follow the "Setting up your own Google Places API key" directions in the next section to set up your key.
 
-After you've set up your Google Places API key, use the normal Eclipse "Clean and build" process.  Then, run the Android project on your device or an Android emulator.  Yup, its that easy!
+After you've set up your Google Places API key, use the normal Eclipse "Clean and build" process.
+
+Last step is to link "Google Play Services" library to the project: 
+
+1. [Install Google Play Services SDK](http://developer.android.com/google/play-services/setup.html#Install)
+2. [Set it as a library project] (http://developer.android.com/tools/projects/projects-eclipse.html#SettingUpLibraryProject)
+
+Then, run the Android project on your device or an Android emulator (should be at least of 4.2.2 to work with Play Services).  Yup, its that easy!
 
 ## Customization
 
