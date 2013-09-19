@@ -44,7 +44,7 @@ Last step is to import the "Google Play Services" library project, which is also
 
 Finally, use the normal Eclipse "Clean and build" process.  Build the `google-play-services_lib` project first, and then the main `OpenTripPlannerAndroid` project.
 
-Then, run the Android project on your device or an Android emulator (emulator should be at least Android 4.2.2 to work with Play Services).  Yup, its that easy!
+Then, run the Android project on your device or an Android emulator (emulator should be at least Android 4.2.2 to work with Play Services).
 
 ## Customization
 
