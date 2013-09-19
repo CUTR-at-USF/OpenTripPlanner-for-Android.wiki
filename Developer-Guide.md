@@ -40,7 +40,7 @@ Last step is to import the "Google Play Services" library project, which is also
 
 1. In Eclipse, go to `File->Import->Existing Android Code Into Workspace`.
 2. Browse to the `google-play-services_lib` subdirectory in the project, and click `Finish`
-2. Double-check that the `OpenTripPlannerAndroid` has this project listed as a library project by right-clicking on project, then `Properties`, then click on `Android` category in the left column.  If `google-play-services_lib` isn't listed as a library, click on `Add...` and add it~
+2. Double-check that the `OpenTripPlannerAndroid` has this project listed as a library project by right-clicking on project, then `Properties`, then click on `Android` category in the left column.  If `google-play-services_lib` isn't listed as a library, click on `Add...` and add it.
 
 Finally, use the normal Eclipse "Clean and build" process.  Build the `google-play-services_lib` project first, and then the main `OpenTripPlannerAndroid` project.
 
