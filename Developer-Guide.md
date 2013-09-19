@@ -99,6 +99,8 @@ We separate the Plain Old Java Objects (POJOs) used in the deserialization of th
 
 If you hit a compilation problem in Eclipse, we recommend cleaning your application, then shutting down Eclipse.  Restart Eclipse, and then build the project.  This solves most issues.
 
+If you get a bunch of compilation issues, be sure you have the google-play-services_lib project imported and open in Eclipse (see above "Building and Running..." instructions).  Also double-check that the project is targeting Android 4.3 SDK tools (`Properties->Android->Project Build Target`), which also means you need to install this platform as part of your Android SDK.  Sometimes Eclipse imports a project and changes this `Project Build Target` to a lower Android version, which then causes Eclipse to show build errors.
+
 If you want to quickly test OTP server request/responses from an Android client, you might want to check out our ["OTP Java Client Test" project](https://github.com/CUTR-at-USF/OTP-Java-Client/wiki).  We developed this to help save development time during the iterative API testing process, as on start-up it automatically send a request to a hard-coded REST URL and immediately gives a response if it was successful.  This saves time over doing the same testing process manually in the main OTP for Android app.
 
 **Mailing List** - [OpenTripPlanner Developer list](https://groups.google.com/forum/#!forum/opentripplanner-dev) - Just be sure to mention "OTP Android" in the subject line.
