@@ -28,7 +28,7 @@ See the [Release Notes](https://github.com/CUTR-at-USF/OpenTripPlanner-for-Andro
 * Options to change wheelchair accessibility, max walk distance, etc.
 * Feedback email for Android client maintainer or to particular OTP server maintainer
 * Working across multiple OTP server REST API versions
-* "Bike triangle" support, allowing custom bike trips to balance how quick, flat, and "bike-friendly" trip results are
+* Bike custom trip options (called "Bike triangle" on the OTP website), allowing custom bike trips to balance how quick, flat, and "bike-friendly" trip results are
 * Date and time support to plan a trip to an specific departure/arrival time.
 * Low battery consumption using the optimized "Google Play Services" for retrieve user's location.
 
