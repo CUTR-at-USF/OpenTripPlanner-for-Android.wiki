@@ -36,14 +36,15 @@ Then, in Eclipse do "File->Import->Maven->Existing Maven Projects", and point to
 
 You'll need your own [Google Places API](https://developers.google.com/places/documentation/) key to point-of-interest search.  Follow the "Setting up your own Google Places API key" directions in the next section to set up your key.
 
-After you've set up your Google Places API key, use the normal Eclipse "Clean and build" process.
+Last step is to import the "Google Play Services" library project, which is also included in the Git repository: 
 
-Last step is to link "Google Play Services" library to the project: 
+1. In Eclipse, go to `File->Import->Existing Android Code Into Workspace`.
+2. Browse to the `google-play-services_lib` subdirectory in the project, and click `Finish`
+2. Double-check that the `OpenTripPlannerAndroid` has this project listed as a library project by right-clicking on project, then `Properties`, then click on `Android` category in the left column.  If `google-play-services_lib` isn't listed as a library, click on `Add...` and add it~
 
-1. [Install Google Play Services SDK](http://developer.android.com/google/play-services/setup.html#Install)
-2. [Set it as a library project] (http://developer.android.com/tools/projects/projects-eclipse.html#SettingUpLibraryProject)
+Finally, use the normal Eclipse "Clean and build" process.  Build the `google-play-services_lib` project first, and then the main `OpenTripPlannerAndroid` project.
 
-Then, run the Android project on your device or an Android emulator (should be at least of 4.2.2 to work with Play Services).  Yup, its that easy!
+Then, run the Android project on your device or an Android emulator (emulator should be at least Android 4.2.2 to work with Play Services).  Yup, its that easy!
 
 ## Customization
 
