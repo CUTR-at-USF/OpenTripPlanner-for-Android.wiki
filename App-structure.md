@@ -1,13 +1,13 @@
 # Packages
 
-* `"base"`: holds the activities that compound the app along with the  `Application` class that holds all internal constants and the selected server.
+* `"base"`: holds the activities that compound the app along with the [Application] (http://developer.android.com/reference/android/app/Application.html) class that holds all internal constants and the selected server.
 * `fragments`: core fragments, used to handle the UI and callbacks from other activities or tasks.
 * `listeners`: interfaces to define the handlers and callbacks for activities, fragments and tasks intercommunication.
 * `maps`: utility class to retrieve [custom tiles for Maps API V2] (http://developer.android.com/reference/com/google/android/gms/maps/model/UrlTileProvider.html).
 * `model`: classes to represent the main objects used by app which have certain correspondences with the OTP back-end objects.
 * `pois`: common interface to allow upper classes to use indifferently point-of-interest search (or simply geocoding/inverse geocoding) from different providers. Also contains implementations for [MapQuest Nominatim ] (http://developer.mapquest.com/web/products/open/nominatim) and [Google Places] (https://developers.google.com/places/documentation/).
-* `sqlite`: manage all the connectivity to the database, db is used to store the servers list in the device.
-* `tasks`: asynchronous tasks to perform request to external servers and don't block UI. They work with defined listener to allow callbacks from the classes that start them.
+* `sqlite`: manage all the connectivity to the database, it is used to store the servers list in the device.
+* `tasks`: [asynchronous tasks] (http://developer.android.com/reference/android/os/AsyncTask.html) to perform request to external servers and don't block UI. They work with defined listener to allow callbacks from the classes that start them.
 * `util`: different utils and helpers. Location functions, date&time utilities, deserialization of server responses (with [Jackson] (http://wiki.fasterxml.com/JacksonHome)), organization of server received information, UI custom components and UI custom dialogs.
 
 
@@ -40,7 +40,7 @@ To handle all of this intercommunication uses different mechanisms:
 
 Holds all the functionality related to the settings menu. Some of the logic is provided by the SDK as it extends PreferenceActivity. As was said before [PreferenceFragment](http://developer.android.com/reference/android/preference/PreferenceFragment.html) is not used to allow maintain compatibility with Froyo (API level 8).
 
-Contains the handlers for settings values changes. Some important functionality here is for the case when the "custom server URL" is changed, when it makes a call to an Asynchronous task (AsyncTask classes in Android) to directly check if it's correct to avoid a non working server to be set, so also have a callback to retrieve task information. 
+Contains the handlers for settings values changes. Some important functionality here is for the case when the "custom server URL" is changed, when it makes a call to an [Asynchronous task] ((http://developer.android.com/reference/android/os/AsyncTask.html)) to directly check if it's correct to avoid a non working server to be set, so also have a callback to retrieve task information. 
 
 Some complex callbacks are directly  in `MainFragment` because it uses the listener for `SharedPreferences` change, that is triggered when a preference is changed. Also in some cases information is added to the intent that will receive `MyActivity` to call from there `MainFragment` if the action can't be directly related to a preference change.
 
@@ -100,7 +100,7 @@ Retrieves from the selected OTP server the available transit modes and the serve
 
 Metadata is only requested for custom servers, because in the [servers list Google doc] (https://docs.google.com/spreadsheet/ccc?key=0AgWy8ujaGosCdDhxTC04cUZNeHo0eGFBQTBpU2dxN0E&hl=en_US&authkey=CK-H__IP#gid=0) this is information is already present, so with the call to obtain the server list we avoid to make a second one requesting metadata.
 
-This request is performed by the `MainFragment` (actively being instantiated or through the callback for changed settings) and the result is also returned to it. When the bounds are received they are saved to the db for future uses, painted in the map and set to control server limits and geocoding.
+This request is performed by the `MainFragment` (actively being instantiated or through the callback for changed settings) and the result is also returned to it. When the bounds are received they are saved to the database for future uses, painted in the map and set to control server limits and geocoding.
 
 
 ### `ServerChecker`
@@ -118,7 +118,7 @@ In the second case a progress information is shown to give the user some feedbac
 
 Obtains a server list and auto detects a server if this preference is checked and a valid location is passed.
 
-The server list would be obtained from the db unless is forced to download (when the user updates server list on setting menu), if the db is empty, off course, is also downloaded.
+The server list would be obtained from the database unless is forced to download (when the user updates server list on setting menu), if the database is empty, off course, is also downloaded.
 
 If the location is valid, the preference for autodetect server is activated and is in the range of a server in the servers list (the custom server stays out of this), this server is automatically chosen. If not, a list with all the servers is offered to the user including an entry to insert an URL for a "custom server".
 
