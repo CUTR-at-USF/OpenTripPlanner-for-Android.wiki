@@ -8,7 +8,6 @@ On start, the UI for the `MainFragment` is created inflating the correspondent X
 If this fails all UI interface is disabled with `setEnabled` method for all button views and disabling the options menu. When the app is resumed (presumably coming for a successful installation of Play Services) the map is retrieved again and if this is done OK all gets re-enabled. This way the app never is in a failure state.
 
 ### Map initialization
-Custom string e tal tamén
 
 ### Connection of the Location Client
 
