@@ -1,1 +1,26 @@
-Internal and external behavior, with the user interaction, to set the parameters, make a request and see the results.
+## Application start
+Chain of events that occur on app loading without user interaction.
+
+### Interface initialization
+
+On start, the UI for the `MainFragment` is created inflating the correspondent XML files and setting the listeners for the buttons, gestures and map. Before adding the listeners to the map, the map should be retrieved, this can fail because [Play Services are not correctly configured in the device] (http://developer.android.com/google/play-services/setup.html#ensure). 
+
+If this fails all UI interface is disabled with `setEnabled` method for all button views and disabling the options menu. When the app is resumed (presumably coming for a successful installation of Play Services) the map is retrieved again and if this is done OK all gets re-enabled. This way the app never is in a failure state.
+
+### Map initialization
+Custom string e tal tamén
+
+### Connection of the Location Client
+
+### Set previously selected server
+
+### Restorage of saved state
+
+
+## Parameters setting
+
+
+## Request
+
+
+## Post-request result visualization
