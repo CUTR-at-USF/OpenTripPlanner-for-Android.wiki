@@ -18,7 +18,7 @@ Before diving into the source, its helpful to understand the different pieces th
 
 * [APP structure] (https://github.com/CUTR-at-USF/OpenTripPlanner-for-Android/wiki/App-structure) detailed explanation of the function and internal working of the more important packages and classes that compound the app.
 
-* [Workfow example] See app's internal and external behavior, with the user interaction, to set the parameters, make a request and see the results. Good way to get familiar with intercommunication and app processes.
+* [Workflow example] (https://github.com/CUTR-at-USF/OpenTripPlanner-for-Android/wiki/Workflow-example) See app's internal and external behavior, with the user interaction, to set the parameters, make a request and see the results. Good way to get familiar with intercommunication and app processes.
 
 
 ## Getting Started
