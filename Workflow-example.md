@@ -1,0 +1,1 @@
+Internal and external behavior, with the user interaction, to set the parameters, make a request and see the results.
