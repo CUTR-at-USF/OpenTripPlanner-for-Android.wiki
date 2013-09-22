@@ -128,8 +128,6 @@ Date and time are set in a dialog that is triggered by a "clock" button in the m
 
 The UI consists in two [pickers] (http://developer.android.com/guide/topics/ui/controls/pickers.html) to choose date and time and a [spinner] (http://developer.android.com/guide/topics/ui/controls/spinner.html) to choose whether the desired date will be used to set the arrival or the departure time.
 
-The flow of events to set the date:
-
 1. User clicks on the button.
 
 2. App listener for the button, which is located in `MainFragment`, is called:
