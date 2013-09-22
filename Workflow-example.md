@@ -124,6 +124,34 @@ Three options can be selected:
 
 
 ### Date & time
+Date and time are set in a dialog that is triggered by a "clock" button in the main UI. This dialog is implemented by a Fragment class, following latest Android guidelines, called `DateTimeDialog`.
+
+The UI consists in two [pickers] (http://developer.android.com/guide/topics/ui/controls/pickers.html) to choose date and time and a [spinner] (http://developer.android.com/guide/topics/ui/controls/spinner.html) to choose whether the desired date will be used to set the arrival or the departure time.
+
+The flow of events to set the date:
+
+1. User clicks on the button.
+
+2. App listener for the button, which is located in `MainFragment`, is called:
+    * Fragment is created removing previous instances if any.
+    * A bundle is attached to the new fragment to pass the initial hour. This is used to display the dialog next time with the date&time the user has entered, because it is store in `MainFragment`. Firs time will be actual time.
+    * Method to show the [Dialog Fragment] (http://developer.android.com/reference/android/app/DialogFragment.html) is called.
+
+3. DateTimeDialog receives the control flow and initializes the date and time to the values of the bundle. Received date and time are also used to set the minimum date to choose. 
+
+4. User selects the preferred date and time and press OK.
+
+5. DateTimeDialog OK button listener receives the signal:
+    * Retrieves the data from the pickers and the spinner.
+    * Obatins the activity `MyActivity` for intercommunication with the other fragment and calls the public method of the activity `onDateComplete`.
+
+6. `MyActivity` calls `onDateComplete` in the callback class that was defined previously `MainFragment`.
+
+7. `MainFragment` sets the fields that hold date, time and arriveBy value of the spinner. This values will be used to initialize next time `DateTimeDialog` and to be included in the request when it's triggered.
+
+<img align="center" height="350"  hspace="5" vspace="5"  src="https://f.cloud.github.com/assets/3153388/1188501/9cebde8e-23d4-11e3-86e4-624e4143095b.png"/>  
+<img align="center" height="350"  hspace="5" vspace="5"  src="https://f.cloud.github.com/assets/3153388/1188498/590d9ad6-23d4-11e3-965e-ac22f05f8379.png"/> 
+<img align="center" height="350"  hspace="5" vspace="5"  src="https://f.cloud.github.com/assets/3153388/1188499/592547b2-23d4-11e3-86fc-b7774e6160f5.png"/>  
 
 ### Travel mode & type
 
