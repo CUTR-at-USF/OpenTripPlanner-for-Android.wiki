@@ -128,6 +128,8 @@ Date and time are set in a dialog that is triggered by a "clock" button in the m
 
 The UI consists in two [pickers] (http://developer.android.com/guide/topics/ui/controls/pickers.html) to choose date and time and a [spinner] (http://developer.android.com/guide/topics/ui/controls/spinner.html) to choose whether the desired date will be used to set the arrival or the departure time.
 
+The flow of events to set the date:
+
 1. User clicks on the button.
 
 2. App listener for the button, which is located in `MainFragment`, is called:
@@ -151,12 +153,18 @@ The UI consists in two [pickers] (http://developer.android.com/guide/topics/ui/c
 <img align="center" height="350"  hspace="5" vspace="5"  src="https://f.cloud.github.com/assets/3153388/1188498/590d9ad6-23d4-11e3-965e-ac22f05f8379.png"/> 
 <img align="center" height="350"  hspace="5" vspace="5"  src="https://f.cloud.github.com/assets/3153388/1188499/592547b2-23d4-11e3-86fc-b7774e6160f5.png"/>  
 
+
+
 ### Travel mode & type
+This parameters are grouped in a [drawer layout] (http://developer.android.com/reference/android/support/v4/widget/DrawerLayout.html) which is a fairly used solution in Android nowadays as an elegant way of maximize space for the main interface, in this case the map.
 
-###
+This drawer is open if the user makes the gesture of sliding from the edge of the device screen or presses the handle in the bottom left. To allow normal dismissing of the drawer on press back button, a listener is implemented to release focus from text boxes when drawer is opened, hence the focus passes to the clickable drawer.
 
+* Trip type
+
+* Travel mode
+
+* Bike options
 
 
 ## Request
-
-## Post-request result visualization
