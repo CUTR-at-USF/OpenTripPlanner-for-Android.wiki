@@ -3,9 +3,9 @@ Chain of events that occur on app loading without user interaction.
 
 
 
-### Interface initialization
-
 <img align="right" src="http://i44.tinypic.com/s148wk.jpg" />
+
+### Interface initialization
 
 On app start, the UI for the `MainFragment` is created inflating the correspondent XML files and setting the listeners for the buttons, gestures and map. Before adding the listeners to the map, the map should be retrieved, this can fail because [Play Services are not correctly configured in the device] (http://developer.android.com/google/play-services/setup.html#ensure). 
 
