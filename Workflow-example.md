@@ -1,5 +1,7 @@
-+## Application start
+## Application start
 Chain of events that occur on app loading without user interaction.
+
+
 
 ### Interface initialization
 
@@ -9,17 +11,25 @@ On app start, the UI for the `MainFragment` is created inflating the corresponde
 
 If this fails all UI interface is disabled with `setEnabled` method for all button views and disabling the options menu and an intent is send to Goolge Play services that will a display a dialog to update the services. Also in the blank a map a button will appear to make the update. When the app returns to foreground (presumably coming for a successful installation of Play Services) the map is retrieved again and if this is done OK all gets re-enabled. This way the app never is in a failure state.
 
+
+
 ### Set previously selected server
 
 Selected server on last app usage is retrieved from the database and the bounds are drawn in the map. Map is centered to the center of the selected server.
+
+
 
 ### Map initialization
 
 Previously selected tiles are restored to the map and max zoom level is set to avoid problems zooming too much with custom tiles.
 
+
+
 ### Restoring state
 
 At this point the previous state of the app if is not a fresh start is restored. This is performed with  [saved Instance bundle] (http://developer.android.com/training/basics/activity-lifecycle/recreating.html#RestoreState) received in onActivityCreated, if this bundle is null it means that is a fresh start and a field that allows the rest of the app to be aware of this is set.
+
+
 
 ### Connection of the Location Client
 
@@ -41,10 +51,14 @@ Note that this part will be repeated each time the app comes from the background
         *  User in server bounds: camera will be moved to user's location so he will see his location in the map (it's marked as a blue dot/arrow and [provided by Maps APi] (http://developer.android.com/reference/com/google/android/gms/maps/GoogleMap.html#setMyLocationEnabled(boolean)).
         * User not in server bounds: camera will be centered in server center and a marker will be set to this center to be set as default start location. This way the user can directly move the marker and will not have as default start a location an useless, for him, "MyLocation".        
 
+
+
 ## Parameters setting
 
 
+
 ## Request
+
 
 
 ## Post-request result visualization
