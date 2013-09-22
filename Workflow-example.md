@@ -3,7 +3,7 @@ Chain of events that occur on app loading without user interaction.
 
 
 
-<img align="right" src="http://i44.tinypic.com/s148wk.jpg" />
+<img align="right" height="350"  hspace="5" vspace="5"  src="https://f.cloud.github.com/assets/3153388/1188331/449089ee-23c8-11e3-9a8b-573530fa52e2.png"/>
 
 ### Interface initialization
 
@@ -54,11 +54,83 @@ Note that this part will be repeated each time the app comes from the background
 
 
 ## Parameters setting
+The main parameters to be set are start/end location, date & time to travel and travel mode & type. 
+
+### Start/end location
+There are three different ways to do this:
+
+#### Enter some text to the text boxes.
+1. User starts typing.
+2. A listener for the text box detects that the text has been changed and sets a field to inform of this for the correspondent text box. There is another field to don't trigger this process if the text box was changed by the app.
+3. The user finish typing hence he clicks in the other text box (or changes the focus in an other way) or presses done button. `Task
+4. Geocoding is triggered for the text contents.
+5. Geocoding result are obtained, `GeocodingTask` has finished his exection and passes the control to the callback class that were passed, `MainFragment`:
+    * More than one result: before the task passes the control launches a dialog showing all the locations to select the preferred location. Once is selected last location is passed to the `MainFragment`.
+    * No results: an empty list will be passed to the callback.
+    * One result : obtained address is passed to the `MainFragment` through the callback.
+6. Callback for geocoding is executed. If there were no result an error message is shown, otherwise:
+    * Sets the start/end location field.
+    * Sets the text box to display the result to the user.
+    * Adds, moves the marker to the new position.
+    * Camera is centered to the new location or to an area to fit start and end locations if is not the first location entered.
+
+<img align="center" height="350"  hspace="5" vspace="5"  src="https://f.cloud.github.com/assets/3153388/1188386/214e788e-23cc-11e3-8925-59ee62c3b40b.png"/>
+<img align="center" height="350"  hspace="5" vspace="5"  src="https://f.cloud.github.com/assets/3153388/1188387/216afbda-23cc-11e3-88a1-4b7319a984ab.png"/>
+<img align="center" height="350"  hspace="5" vspace="5"  src="https://f.cloud.github.com/assets/3153388/1188388/217f984c-23cc-11e3-862d-3f9ff9249807.png"/>
+
+#### Choose a point from the map.
+1. User taps or long taps in the map:
+    * Tap: a marker will be set for the text box that has the focus.
+    * Long tap: we can choose between start/end marker
+2. The app receives the marker position.
+    * Marker is inside bounds, marker is set:
+        * Selected marker is moved or added to the selected location.
+        * Text box location is updated to marker coordinates.
+        * A toast is displayed to inform the user.
+        * Preference key to control if "MyLocation" is set as origin or destination is disabled if necessary.
+        * If preference key of "Intelligent Markers" is set to enable, reverse-geocoding will be triggered to the position of the marker.
+    * Marker is outsutide bounds: an error toast is displayed.  
+3. If geocoding was requested:
+    * Geocoding result is closer than a defined constant to marker coordinates: result is accepted.
+        * Marker is moved to the received location.
+        * Location start/end field is updated.
+        * Text box is updated to the received address.
+    * Geocoding result is not close enough: result not accepted:
+        * Whatever, text box is updated with "Marker close to [geocoding result]", although geocoding location want be used.
+
+<img align="center" height="350"  hspace="5" vspace="5"  src="https://f.cloud.github.com/assets/3153388/1188420/fb17454e-23ce-11e3-8757-15ff3497d8a4.png"/>
+<img align="center" height="350"  hspace="5" vspace="5"  src="https://f.cloud.github.com/assets/3153388/1188421/fb2f6c50-23ce-11e3-8e9c-b43f428c2a8d.png"/>
+<img align="center" height="350"  hspace="5" vspace="5"  src="https://f.cloud.github.com/assets/3153388/1188422/fb4ea930-23ce-11e3-8524-5e1321e24ea4.png"/>
+<img align="center" height="350"  hspace="5" vspace="5"  src="https://f.cloud.github.com/assets/3153388/1188427/5f8cc256-23cf-11e3-9850-732cf42394c9.png"/>  
+
+
+
+#### Select an item from the popup menu of the text boxes
+Three options can be selected:
+
+* Current location: travel from user's current location obtained from Location Client.
+    * User's location is not available: no changes will be performed 
+
+* Contact address: and intent is sent requesting the system contact's app all contacts with an address set.
+    * If a contact is selected `MyActivity`, as is the attached activity, will handle the situation in its `onActivityResult` method:
+         * Address will be set as text box contents.
+         * Geocoding will be triggered to obtain the location for that address (using the task and same procedure previously described).
+
+* Point on map: text box whose menu was clicked is selected and a helping message is set as text box hint. Then a point will be added following the use case of the previous section.
+
+<img align="center" height="350"  hspace="5" vspace="5"  src="https://f.cloud.github.com/assets/3153388/1188445/155bf772-23d1-11e3-855f-3202476a2da6.png"/>
+<img align="center" height="350"  hspace="5" vspace="5"  src="https://f.cloud.github.com/assets/3153388/1188444/1556fcf4-23d1-11e3-8725-736fe2ff5552.png"/> 
+<img align="center" height="350"  hspace="5" vspace="5"  src="https://f.cloud.github.com/assets/3153388/1188449/158b78c6-23d1-11e3-828a-388d596cc0dd.png"/>  
+
+
+### Date & time
+
+### Travel mode & type
+
+###
 
 
 
 ## Request
-
-
 
 ## Post-request result visualization
