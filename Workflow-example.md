@@ -3,7 +3,7 @@ Chain of events that occur on app loading without user interaction.
 
 
 
-<img align="right" height="350"  hspace="5" vspace="5"  src="https://f.cloud.github.com/assets/3153388/1188331/449089ee-23c8-11e3-9a8b-573530fa52e2.png"/>
+<img align="right" height="350"  hspace="5" vspace="5"  src="https://googledrive.com/host/0B-CT_8JPFXYxYnlJeTBSYXl0c00/Screenshot_2013-09-21-20-44-46.png"/>
 
 ### Interface initialization
 
@@ -74,9 +74,9 @@ There are three different ways to do this:
     * Adds, moves the marker to the new position.
     * Camera is centered to the new location or to an area to fit start and end locations if is not the first location entered.
 
-<img align="center" height="350"  hspace="5" vspace="5"  src="https://f.cloud.github.com/assets/3153388/1188386/214e788e-23cc-11e3-8925-59ee62c3b40b.png"/>
-<img align="center" height="350"  hspace="5" vspace="5"  src="https://f.cloud.github.com/assets/3153388/1188387/216afbda-23cc-11e3-88a1-4b7319a984ab.png"/>
-<img align="center" height="350"  hspace="5" vspace="5"  src="https://f.cloud.github.com/assets/3153388/1188388/217f984c-23cc-11e3-862d-3f9ff9249807.png"/>
+<img align="center" height="350"  hspace="5" vspace="5"  src="https://googledrive.com/host/0B-CT_8JPFXYxYnlJeTBSYXl0c00/Screenshot_2013-09-22-23-13-12.png"/>
+<img align="center" height="350"  hspace="5" vspace="5"  src="https://googledrive.com/host/0B-CT_8JPFXYxYnlJeTBSYXl0c00/Screenshot_2013-09-22-23-13-53.png"/>
+<img align="center" height="350"  hspace="5" vspace="5"  src="https://googledrive.com/host/0B-CT_8JPFXYxYnlJeTBSYXl0c00/Screenshot_2013-09-22-23-13-59.png"/>
 
 #### Choose a point from the map.
 1. User taps or long taps in the map:
@@ -98,10 +98,10 @@ There are three different ways to do this:
     * Geocoding result is not close enough: result not accepted:
         * Whatever, text box is updated with "Marker close to [geocoding result]", although geocoding location want be used.
 
-<img align="center" height="350"  hspace="5" vspace="5"  src="https://f.cloud.github.com/assets/3153388/1188420/fb17454e-23ce-11e3-8757-15ff3497d8a4.png"/>
-<img align="center" height="350"  hspace="5" vspace="5"  src="https://f.cloud.github.com/assets/3153388/1188421/fb2f6c50-23ce-11e3-8e9c-b43f428c2a8d.png"/>
-<img align="center" height="350"  hspace="5" vspace="5"  src="https://f.cloud.github.com/assets/3153388/1188422/fb4ea930-23ce-11e3-8524-5e1321e24ea4.png"/>
-<img align="center" height="350"  hspace="5" vspace="5"  src="https://f.cloud.github.com/assets/3153388/1188427/5f8cc256-23cf-11e3-9850-732cf42394c9.png"/>  
+<img align="center" height="350"  hspace="5" vspace="5"  src="https://googledrive.com/host/0B-CT_8JPFXYxYnlJeTBSYXl0c00/Screenshot_2013-09-22-23-29-25.png"/>
+<img align="center" height="350"  hspace="5" vspace="5"  src="https://googledrive.com/host/0B-CT_8JPFXYxYnlJeTBSYXl0c00/Screenshot_2013-09-22-23-29-40.png"/>
+<img align="center" height="350"  hspace="5" vspace="5"  src="https://googledrive.com/host/0B-CT_8JPFXYxYnlJeTBSYXl0c00/Screenshot_2013-09-22-23-29-45.png"/>
+<img align="center" height="350"  hspace="5" vspace="5"  src="https://googledrive.com/host/0B-CT_8JPFXYxendsLUlNdmhwRWs/Screenshot_2013-09-22-23-38-00.png"/>  
 
 
 
@@ -118,9 +118,9 @@ Three options can be selected:
 
 * Point on map: text box whose menu was clicked is selected and a helping message is set as text box hint. Then a point will be added following the use case of the previous section.
 
-<img align="center" height="350"  hspace="5" vspace="5"  src="https://f.cloud.github.com/assets/3153388/1188445/155bf772-23d1-11e3-855f-3202476a2da6.png"/>
-<img align="center" height="350"  hspace="5" vspace="5"  src="https://f.cloud.github.com/assets/3153388/1188444/1556fcf4-23d1-11e3-8725-736fe2ff5552.png"/> 
-<img align="center" height="350"  hspace="5" vspace="5"  src="https://f.cloud.github.com/assets/3153388/1188449/158b78c6-23d1-11e3-828a-388d596cc0dd.png"/>  
+<img align="center" height="350"  hspace="5" vspace="5"  src="https://googledrive.com/host/0B-CT_8JPFXYxendsLUlNdmhwRWs/Screenshot_2013-09-22-23-45-09.png"/>
+<img align="center" height="350"  hspace="5" vspace="5"  src="https://googledrive.com/host/0B-CT_8JPFXYxendsLUlNdmhwRWs/Screenshot_2013-09-22-23-45-20.png"/> 
+<img align="center" height="350"  hspace="5" vspace="5"  src="https://googledrive.com/host/0B-CT_8JPFXYxendsLUlNdmhwRWs/Screenshot_2013-09-22-23-47-25.png"/>  
 
 
 ### Date & time
@@ -149,9 +149,9 @@ The flow of events to set the date:
 
 7. `MainFragment` sets the fields that hold date, time and arriveBy value of the spinner. This values will be used to initialize next time `DateTimeDialog` and to be included in the request when it's triggered.
 
-<img align="center" height="350"  hspace="5" vspace="5"  src="https://f.cloud.github.com/assets/3153388/1188501/9cebde8e-23d4-11e3-86e4-624e4143095b.png"/>  
-<img align="center" height="350"  hspace="5" vspace="5"  src="https://f.cloud.github.com/assets/3153388/1188498/590d9ad6-23d4-11e3-965e-ac22f05f8379.png"/> 
-<img align="center" height="350"  hspace="5" vspace="5"  src="https://f.cloud.github.com/assets/3153388/1188499/592547b2-23d4-11e3-86fc-b7774e6160f5.png"/>  
+<img align="center" height="350"  hspace="5" vspace="5"  src="https://googledrive.com/host/0B-CT_8JPFXYxendsLUlNdmhwRWs/Screenshot_2013-09-23-00-15-46.png"/>  
+<img align="center" height="350"  hspace="5" vspace="5"  src="https://googledrive.com/host/0B-CT_8JPFXYxendsLUlNdmhwRWs/Screenshot_2013-09-23-00-06-01.png"/> 
+<img align="center" height="350"  hspace="5" vspace="5"  src="https://googledrive.com/host/0B-CT_8JPFXYxendsLUlNdmhwRWs/Screenshot_2013-09-23-00-06-07.png"/>  
 
 
 
@@ -167,7 +167,7 @@ A listener is implemented to detect when the custom optimization for bike is sel
 * Travel mode: also managed by a listview, this time also a listener is necessary to change the optimization type accordingly with the travel mode selected.
 
 
-<img align="right" wide="250"  hspace="5" vspace="5"  src="https://f.cloud.github.com/assets/3153388/1190709/de28399e-243b-11e3-8f4f-2c073e3803ce.png"/> 
+<img align="right" wide="250"  hspace="5" vspace="5"  src="https://googledrive.com/host/0B-CT_8JPFXYxendsLUlNdmhwRWs/biketriangle.png"/> 
 
 * Bike options: this was a challenging part because there is no component in Android similar to the [bike triangle] (https://github.com/openplans/OpenTripPlanner/wiki/Bike-Triangle) pressent in the web interface
 
