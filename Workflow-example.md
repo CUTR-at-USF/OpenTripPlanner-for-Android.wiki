@@ -160,11 +160,19 @@ This parameters are grouped in a [drawer layout] (http://developer.android.com/r
 
 This drawer is open if the user makes the gesture of sliding from the edge of the device screen or presses the handle in the bottom left. To allow normal dismissing of the drawer on press back button, a listener is implemented to release focus from text boxes when drawer is opened, hence the focus passes to the clickable drawer.
 
-* Trip type
+* Trip type: a [listview] (http://developer.android.com/guide/topics/ui/layout/listview.html) is used to present this parameter and save the state of the preference. When the request is processed selected value is retrieved from the listview.
+The values offered by this list are dependent to the travel mode, as there are different optimizations by travel mode, as bike custom optimization.
+A listener is implemented to detect when the custom optimization for bike is selected to enable/disable bike parameters.
 
-* Travel mode
+* Travel mode: also managed by a listview, this time also a listener is necessary to change the optimization type accordingly with the travel mode selected.
 
-* Bike options
+
+<img align="right" wide="250"  hspace="5" vspace="5"  src="https://f.cloud.github.com/assets/3153388/1190709/de28399e-243b-11e3-8f4f-2c073e3803ce.png"/> 
+
+* Bike options: this was a challenging part because there is no component in Android similar to the [bike triangle] (https://github.com/openplans/OpenTripPlanner/wiki/Bike-Triangle) pressent in the web interface
+
+to manage this there is a full layout on the low part of the drawer composed by a title bar, tags to better undestand the bar and a custom seek bar with range support. Thanks to the creators of this [range-seek-bar] (https://code.google.com/p/range-seek-bar/) and to the user that added [colos support] (https://code.google.com/p/range-seek-bar/issues/detail?id=12) which is the version used.
+The only changes made to the version is issues pages is a trivial function to change the bar colors while the bar is initialized. This is the only way to show the bar as faded when is disabled, because it does not have XML support, to add colors to enable/disabled state.
 
 
 ## Request
