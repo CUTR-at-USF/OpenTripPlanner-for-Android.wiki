@@ -3,7 +3,7 @@ Chain of events that occur on app loading without user interaction.
 
 
 
-<img align="right" height="350"  hspace="5" vspace="5"  src="https://googledrive.com/host/0B-CT_8JPFXYxendsLUlNdmhwRWs/Screenshot_2013-09-21-20-44-46.png"/>
+<img align="right" width="200"  hspace="5" vspace="5"  src="https://googledrive.com/host/0B-CT_8JPFXYxendsLUlNdmhwRWs/Screenshot_2013-09-21-20-44-46.png"/>
 
 ### Interface initialization
 
@@ -74,9 +74,9 @@ There are three different ways to do this:
     * Adds, moves the marker to the new position.
     * Camera is centered to the new location or to an area to fit start and end locations if is not the first location entered.
 
-<img align="center" height="350"  hspace="5" vspace="5"  src="https://googledrive.com/host/0B-CT_8JPFXYxendsLUlNdmhwRWs/Screenshot_2013-09-22-23-13-12.png"/>
-<img align="center" height="350"  hspace="5" vspace="5"  src="https://googledrive.com/host/0B-CT_8JPFXYxendsLUlNdmhwRWs/Screenshot_2013-09-22-23-13-53.png"/>
-<img align="center" height="350"  hspace="5" vspace="5"  src="https://googledrive.com/host/0B-CT_8JPFXYxendsLUlNdmhwRWs/Screenshot_2013-09-22-23-13-59.png"/>
+<img align="center" width="200"  hspace="5" vspace="5"  src="https://googledrive.com/host/0B-CT_8JPFXYxendsLUlNdmhwRWs/Screenshot_2013-09-22-23-13-12.png"/>
+<img align="center" width="200"  hspace="5" vspace="5"  src="https://googledrive.com/host/0B-CT_8JPFXYxendsLUlNdmhwRWs/Screenshot_2013-09-22-23-13-53.png"/>
+<img align="center" width="200"  hspace="5" vspace="5"  src="https://googledrive.com/host/0B-CT_8JPFXYxendsLUlNdmhwRWs/Screenshot_2013-09-22-23-13-59.png"/>
 
 #### Choose a point from the map.
 1. User taps or long taps in the map:
@@ -98,10 +98,10 @@ There are three different ways to do this:
     * Geocoding result is not close enough: result not accepted:
         * Whatever, text box is updated with "Marker close to [geocoding result]", although geocoding location want be used.
 
-<img align="center" height="350"  hspace="5" vspace="5"  src="https://googledrive.com/host/0B-CT_8JPFXYxendsLUlNdmhwRWs/Screenshot_2013-09-22-23-29-25.png"/>
-<img align="center" height="350"  hspace="5" vspace="5"  src="https://googledrive.com/host/0B-CT_8JPFXYxendsLUlNdmhwRWs/Screenshot_2013-09-22-23-29-40.png"/>
-<img align="center" height="350"  hspace="5" vspace="5"  src="https://googledrive.com/host/0B-CT_8JPFXYxendsLUlNdmhwRWs/Screenshot_2013-09-22-23-29-45.png"/>
-<img align="center" height="350"  hspace="5" vspace="5"  src="https://googledrive.com/host/0B-CT_8JPFXYxendsLUlNdmhwRWs/Screenshot_2013-09-22-23-38-00.png"/>  
+<img align="center" width="200"  hspace="5" vspace="5"  src="https://googledrive.com/host/0B-CT_8JPFXYxendsLUlNdmhwRWs/Screenshot_2013-09-22-23-29-25.png"/>
+<img align="center" width="200"  hspace="5" vspace="5"  src="https://googledrive.com/host/0B-CT_8JPFXYxendsLUlNdmhwRWs/Screenshot_2013-09-22-23-29-40.png"/>
+<img align="center" width="200"  hspace="5" vspace="5"  src="https://googledrive.com/host/0B-CT_8JPFXYxendsLUlNdmhwRWs/Screenshot_2013-09-22-23-29-45.png"/>
+<img align="center" width="200"  hspace="5" vspace="5"  src="https://googledrive.com/host/0B-CT_8JPFXYxendsLUlNdmhwRWs/Screenshot_2013-09-22-23-38-00.png"/>  
 
 
 
@@ -118,9 +118,9 @@ Three options can be selected:
 
 * Point on map: text box whose menu was clicked is selected and a helping message is set as text box hint. Then a point will be added following the use case of the previous section.
 
-<img align="center" height="350"  hspace="5" vspace="5"  src="https://googledrive.com/host/0B-CT_8JPFXYxendsLUlNdmhwRWs/Screenshot_2013-09-22-23-45-09.png"/>
-<img align="center" height="350"  hspace="5" vspace="5"  src="https://googledrive.com/host/0B-CT_8JPFXYxendsLUlNdmhwRWs/Screenshot_2013-09-22-23-45-20.png"/> 
-<img align="center" height="350"  hspace="5" vspace="5"  src="https://googledrive.com/host/0B-CT_8JPFXYxendsLUlNdmhwRWs/Screenshot_2013-09-22-23-47-25.png"/>  
+<img align="center" width="200"  hspace="5" vspace="5"  src="https://googledrive.com/host/0B-CT_8JPFXYxendsLUlNdmhwRWs/Screenshot_2013-09-22-23-45-09.png"/>
+<img align="center" width="200"  hspace="5" vspace="5"  src="https://googledrive.com/host/0B-CT_8JPFXYxendsLUlNdmhwRWs/Screenshot_2013-09-22-23-45-20.png"/> 
+<img align="center" width="200"  hspace="5" vspace="5"  src="https://googledrive.com/host/0B-CT_8JPFXYxendsLUlNdmhwRWs/Screenshot_2013-09-22-23-47-25.png"/>  
 
 
 ### Date & time
@@ -149,9 +149,9 @@ The flow of events to set the date:
 
 7. `MainFragment` sets the fields that hold date, time and arriveBy value of the spinner. This values will be used to initialize next time `DateTimeDialog` and to be included in the request when it's triggered.
 
-<img align="center" height="350"  hspace="5" vspace="5"  src="https://googledrive.com/host/0B-CT_8JPFXYxendsLUlNdmhwRWs/Screenshot_2013-09-23-00-15-46.png"/>  
-<img align="center" height="350"  hspace="5" vspace="5"  src="https://googledrive.com/host/0B-CT_8JPFXYxendsLUlNdmhwRWs/Screenshot_2013-09-23-00-06-01.png"/> 
-<img align="center" height="350"  hspace="5" vspace="5"  src="https://googledrive.com/host/0B-CT_8JPFXYxendsLUlNdmhwRWs/Screenshot_2013-09-23-00-06-07.png"/>  
+<img align="center" width="200" hspace="5" vspace="5"  src="https://googledrive.com/host/0B-CT_8JPFXYxendsLUlNdmhwRWs/Screenshot_2013-09-23-00-15-46.png"/>
+<img align="center" width="200"  hspace="5" vspace="5"  src="https://googledrive.com/host/0B-CT_8JPFXYxendsLUlNdmhwRWs/Screenshot_2013-09-23-00-06-01.png"/>
+<img align="center" width="200"  hspace="5" vspace="5"  src="https://googledrive.com/host/0B-CT_8JPFXYxendsLUlNdmhwRWs/Screenshot_2013-09-23-00-06-07.png"/>
 
 
 
@@ -167,12 +167,68 @@ A listener is implemented to detect when the custom optimization for bike is sel
 * Travel mode: also managed by a listview, this time also a listener is necessary to change the optimization type accordingly with the travel mode selected.
 
 
-<img align="right" wide="250"  hspace="5" vspace="5"  src="https://googledrive.com/host/0B-CT_8JPFXYxendsLUlNdmhwRWs/biketriangle.png"/> 
+* Bike options: this was a challenging part because there is no component in Android similar to the [bike triangle] (https://github.com/openplans/OpenTripPlanner/wiki/Bike-Triangle) present in the web interface.
 
-* Bike options: this was a challenging part because there is no component in Android similar to the [bike triangle] (https://github.com/openplans/OpenTripPlanner/wiki/Bike-Triangle) pressent in the web interface
+    * To manage this there is a full layout on the low part of the drawer composed by a title bar, tags to better understand the bar and a custom seek bar with range support.
 
-to manage this there is a full layout on the low part of the drawer composed by a title bar, tags to better undestand the bar and a custom seek bar with range support. Thanks to the creators of this [range-seek-bar] (https://code.google.com/p/range-seek-bar/) and to the user that added [colos support] (https://code.google.com/p/range-seek-bar/issues/detail?id=12) which is the version used.
-The only changes made to the version is issues pages is a trivial function to change the bar colors while the bar is initialized. This is the only way to show the bar as faded when is disabled, because it does not have XML support, to add colors to enable/disabled state.
+    * This part was challenging, because the addition of the values for the three parameters should be always one, and there is also no easy way to relate different seekbars in Android (also we should decide which one to move). The final solution was to use a seekbar intended to choose a range of values to a different function with the help of custom colors for each interval. Thanks to the creators of this [range-seek-bar] (https://code.google.com/p/range-seek-bar/) and to the user who added [colors support] (https://code.google.com/p/range-seek-bar/issues/detail?id=12) which is the version used.
+The only changes made to this last version is a trivial function to change the bar colors while the bar is initialized. This is the only way to show the bar as faded when is disabled, because it does not have XML support, to add colors to enable/disable state.
 
+    * The seekbar is connected through a callback to the `MainFragment` and when the values are updated they are registered to a field to use them later on in the request.
+
+<img align="center" width="200"  hspace="5" vspace="5"  src="https://googledrive.com/host/0B-CT_8JPFXYxendsLUlNdmhwRWs/Screenshot_2013-09-22-21-43-04.png"/>
+<img align="center" width="200"  hspace="5" vspace="5"  src="https://googledrive.com/host/0B-CT_8JPFXYxendsLUlNdmhwRWs/Screenshot_2013-09-22-21-43-15.png"/>
+<img align="center" width="200"  hspace="5" vspace="5"  src="https://googledrive.com/host/0B-CT_8JPFXYxendsLUlNdmhwRWs/Screenshot_2013-09-22-21-43-23.png"/>
 
 ## Request
+There are two different ways to trigger geocoding, pressing "done" button in the sliding keyboard when the end location is entered or pressing the "plan trip" button (actually with a magnifying glass icon). In the first case geocoding will be processed if is needed running `OTPGeocoding` task and running the request when the callback for the geocoding result is activated, only if this callback receives a valid result.
+
+1. User taps on UI button for plan trip.
+
+2. `MainFragment` callback is activated.
+
+3. If an old route is drawn in the map it's removed.
+
+4. The process stops and user is informed of the failure if:
+    * Start or end location are not set.
+    * Both locations are the some (actually it only detects this if both are "MyLocation").
+    * "MyLocation" is used but user's location can not be retrieved.
+
+5. All parameters are gathered. And included in a `Request` object of the OTP backend through `opentripplanner-pojos` helper project. This class organizes introduced parameters so is more easy to retrieve them when the URL will be created and also shows all the possible parameters for a request. Parameters are obtained from:
+    * Fields of `MainFragment`.
+    * Travel mode and trip type that are directly obtained from the respective listviews.
+    * Max walk distance and accessible routes are retrieved from the preferences, were are stored. 
+
+6. A weak reference to the activity is obtained (because of the reasons explained in [task section of App structure] (https://github.com/CUTR-at-USF/OpenTripPlanner-for-Android/wiki/App-structure#asynchronous-tasks)) and `TripRequest` task is created and executed.
+
+7. Keyboard is hidden to have the map full screen as it's no longer needed.
+
+8. `TripRequest` tasks creates a waiting dialog in `onPreExecute` method, before starting real execution to give the user feedback that the request has been started. 
+
+9. `Request` object is used to create the actual URL for the request to the selected server and the task requests this URL.
+
+10. A "JSON" object is obtained in response from the server and is mapped with Jackson to the `Response` class of `opentripplanner-pojos`. If there is an error with this mapping the exception will be captured and the user will be informed. In the last release of the app, normal trip panning errors ("as trip out of boundaries") are detected as this point as the actual Jackson configuration with `opentripplanner-pojos` can't make the mapping of the `PlannerError` class to have a detailed output of the error and triggers an exception.
+
+11. If response was obtained correctly it's passed to the task callback and the task finishes it's execution.
+
+12. `MainFragment` receives the callback:
+    * [Itineraries] (http://opentripplanner.org/javadoc/0.9.2/org/opentripplanner/api/model/Itinerary.html)  and [legs] (http://opentripplanner.org/javadoc/0.9.2/org/opentripplanner/api/model/Leg.html) for them are analyzed and route is drawn to the map:
+        * A polyline displaying all the route.
+        * Mode markers to each mode of transport change informing of:
+            * Transit segment: time of departure, head-sign of the transport and time of departure.
+            * Connection walk/bike segment: where to go to pick the next transit medium and time and 
+        * Map is centered and zoomed to just fit all the trip in the screen.
+distance to get there.
+    * Itineraries spinner from the bottom of the UI is filled with received itineraries.
+    * Itineraries are passed to `FragmentListener` to make them available to other activities and fragments that use this listener (as the step-by-step directions).
+    * Start/end location are copied to detach them from text boxes and remember origin and destination for the trip.
+
+13. finish!
+
+
+<img align="center" width="200"  hspace="5" vspace="5"  src="https://googledrive.com/host/0B-CT_8JPFXYxendsLUlNdmhwRWs/Screenshot_2013-09-22-21-42-00.png"/>
+<img align="center" width="200"  hspace="5" vspace="5"  src="https://googledrive.com/host/0B-CT_8JPFXYxendsLUlNdmhwRWs/Screenshot_2013-09-22-21-42-06.png"/>
+<img align="center" width="200"  hspace="5" vspace="5"  src="https://googledrive.com/host/0B-CT_8JPFXYxendsLUlNdmhwRWs/Screenshot_2013-09-22-21-42-21.png"/>
+<img align="center" width="200"  hspace="5" vspace="5"  src="https://googledrive.com/host/0B-CT_8JPFXYxendsLUlNdmhwRWs/Screenshot_2013-09-22-21-42-28.png"/>
+<img align="center" width="200"  hspace="5" vspace="5"  src="https://googledrive.com/host/0B-CT_8JPFXYxendsLUlNdmhwRWs/Screenshot_2013-09-22-21-42-34.png"/>
+<img align="center" width="200"  hspace="5" vspace="5"  src="https://googledrive.com/host/0B-CT_8JPFXYxendsLUlNdmhwRWs/Screenshot_2013-09-22-21-42-41.png"/>
