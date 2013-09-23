@@ -3,7 +3,7 @@ Chain of events that occur on app loading without user interaction.
 
 
 
-<img align="right" height="350"  hspace="5" vspace="5"  src="https://googledrive.com/host/0B-CT_8JPFXYxYnlJeTBSYXl0c00/Screenshot_2013-09-21-20-44-46.png"/>
+<img align="right" height="350"  hspace="5" vspace="5"  src="https://googledrive.com/host/0B-CT_8JPFXYxendsLUlNdmhwRWs/Screenshot_2013-09-21-20-44-46.png"/>
 
 ### Interface initialization
 
@@ -74,9 +74,9 @@ There are three different ways to do this:
     * Adds, moves the marker to the new position.
     * Camera is centered to the new location or to an area to fit start and end locations if is not the first location entered.
 
-<img align="center" height="350"  hspace="5" vspace="5"  src="https://googledrive.com/host/0B-CT_8JPFXYxYnlJeTBSYXl0c00/Screenshot_2013-09-22-23-13-12.png"/>
-<img align="center" height="350"  hspace="5" vspace="5"  src="https://googledrive.com/host/0B-CT_8JPFXYxYnlJeTBSYXl0c00/Screenshot_2013-09-22-23-13-53.png"/>
-<img align="center" height="350"  hspace="5" vspace="5"  src="https://googledrive.com/host/0B-CT_8JPFXYxYnlJeTBSYXl0c00/Screenshot_2013-09-22-23-13-59.png"/>
+<img align="center" height="350"  hspace="5" vspace="5"  src="https://googledrive.com/host/0B-CT_8JPFXYxendsLUlNdmhwRWs/Screenshot_2013-09-22-23-13-12.png"/>
+<img align="center" height="350"  hspace="5" vspace="5"  src="https://googledrive.com/host/0B-CT_8JPFXYxendsLUlNdmhwRWs/Screenshot_2013-09-22-23-13-53.png"/>
+<img align="center" height="350"  hspace="5" vspace="5"  src="https://googledrive.com/host/0B-CT_8JPFXYxendsLUlNdmhwRWs/Screenshot_2013-09-22-23-13-59.png"/>
 
 #### Choose a point from the map.
 1. User taps or long taps in the map:
@@ -98,9 +98,9 @@ There are three different ways to do this:
     * Geocoding result is not close enough: result not accepted:
         * Whatever, text box is updated with "Marker close to [geocoding result]", although geocoding location want be used.
 
-<img align="center" height="350"  hspace="5" vspace="5"  src="https://googledrive.com/host/0B-CT_8JPFXYxYnlJeTBSYXl0c00/Screenshot_2013-09-22-23-29-25.png"/>
-<img align="center" height="350"  hspace="5" vspace="5"  src="https://googledrive.com/host/0B-CT_8JPFXYxYnlJeTBSYXl0c00/Screenshot_2013-09-22-23-29-40.png"/>
-<img align="center" height="350"  hspace="5" vspace="5"  src="https://googledrive.com/host/0B-CT_8JPFXYxYnlJeTBSYXl0c00/Screenshot_2013-09-22-23-29-45.png"/>
+<img align="center" height="350"  hspace="5" vspace="5"  src="https://googledrive.com/host/0B-CT_8JPFXYxendsLUlNdmhwRWs/Screenshot_2013-09-22-23-29-25.png"/>
+<img align="center" height="350"  hspace="5" vspace="5"  src="https://googledrive.com/host/0B-CT_8JPFXYxendsLUlNdmhwRWs/Screenshot_2013-09-22-23-29-40.png"/>
+<img align="center" height="350"  hspace="5" vspace="5"  src="https://googledrive.com/host0B-CT_8JPFXYxendsLUlNdmhwRWs/Screenshot_2013-09-22-23-29-45.png"/>
 <img align="center" height="350"  hspace="5" vspace="5"  src="https://googledrive.com/host/0B-CT_8JPFXYxendsLUlNdmhwRWs/Screenshot_2013-09-22-23-38-00.png"/>  
 
 
