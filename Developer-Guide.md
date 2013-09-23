@@ -16,9 +16,14 @@ Before diving into the source, its helpful to understand the different pieces th
 
 ## Understanding the app
 
+### Basic flow of the app:
+![flow diagram] (https://docs.google.com/drawings/d/18WOkJlVqGvrYz3fHdeqUViJqjGpiydZ9rN1pUcBJ5Bg/pub?w=1088&h=830)
+
+### Explanation of the internals:
+
 * [APP structure] (https://github.com/CUTR-at-USF/OpenTripPlanner-for-Android/wiki/App-structure) detailed explanation of the function and internal working of the more important packages and classes that compound the app.
 
-* [Workflow example] (https://github.com/CUTR-at-USF/OpenTripPlanner-for-Android/wiki/Workflow-example) See app's internal and external behavior, with the user interaction, to set the parameters, make a request and see the results. Good way to get familiar with intercommunication and app processes.
+* [Workflow detailed example] (https://github.com/CUTR-at-USF/OpenTripPlanner-for-Android/wiki/Workflow-example) See app's internal and external behavior, with the user interaction, to set the parameters, make a request and see the results. Good way to get familiar with intercommunication and app processes.
 
 
 ## Getting Started
