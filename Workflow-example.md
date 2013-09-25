@@ -135,19 +135,24 @@ The flow of events to set the date:
 2. App listener for the button, which is located in `MainFragment`, is called:
     * Fragment is created removing previous instances if any.
     * A bundle is attached to the new fragment to pass the initial hour. This is used to display the dialog next time with the date&time the user has entered, because it is store in `MainFragment`. Firs time will be actual time.
-    * Method to show the [Dialog Fragment] (http://developer.android.com/reference/android/app/DialogFragment.html) is called.
 
-3. DateTimeDialog receives the control flow and initializes the date and time to the values of the bundle. Received date and time are also used to set the minimum date to choose. 
+3. Method to show the [Dialog Fragment] (http://developer.android.com/reference/android/app/DialogFragment.html) is called, passed control flow.
 
-4. User selects the preferred date and time and press OK.
+4. DateTimeDialog initializes the date and time to the values of the bundle. Received date and time are also used to set the minimum date to choose. 
 
-5. DateTimeDialog OK button listener receives the signal:
+5. Dialog is shown to the user.
+
+6. User uses controls to select the preferred date and time.
+
+7. User press OK.
+
+8. DateTimeDialog OK button listener receives the signal:
     * Retrieves the data from the pickers and the spinner.
     * Obatins the activity `MyActivity` for intercommunication with the other fragment and calls the public method of the activity `onDateComplete`.
 
-6. `MyActivity` calls `onDateComplete` in the callback class that was defined previously `MainFragment`.
+9. `MyActivity` calls `onDateComplete` in the callback class that was defined previously `MainFragment`.
 
-7. `MainFragment` sets the fields that hold date, time and arriveBy value of the spinner. This values will be used to initialize next time `DateTimeDialog` and to be included in the request when it's triggered.
+10. `MainFragment` sets the fields that hold date, time and arriveBy value of the spinner. This values will be used to initialize next time `DateTimeDialog` and to be included in the request when it's triggered.
 
 <img align="center" width="200" hspace="5" vspace="5"  src="https://googledrive.com/host/0B-CT_8JPFXYxendsLUlNdmhwRWs/Screenshot_2013-09-23-00-15-46.png"/>
 <img align="center" width="200"  hspace="5" vspace="5"  src="https://googledrive.com/host/0B-CT_8JPFXYxendsLUlNdmhwRWs/Screenshot_2013-09-23-00-06-01.png"/>
