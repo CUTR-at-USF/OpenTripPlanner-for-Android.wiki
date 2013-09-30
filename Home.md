@@ -15,8 +15,8 @@ Download the app via the [Google Play store](https://play.google.com/store/apps/
 See the [Release Notes](https://github.com/CUTR-at-USF/OpenTripPlanner-for-Android/wiki/Release-Notes) for version details.
 
 ##Currently implemented features
+<img src="https://github.com/CUTR-at-USF/OpenTripPlanner-for-Android/wiki/DeviceArt1.png" width="344" height="598" align=right />
 * Plan trips via bus, bike, and walk that are linked together using any OTP server
-<img src="https://github.com/CUTR-at-USF/OpenTripPlanner-for-Android/wiki/OTP_Android_screenshots.png" width="283" height="490" align=right />
 * Draggable markers for start/end locations
 * Draw path on map with markers for transitioning modes, to show info for the next mode, place and time when tapped.
 * Map multi-touch support
