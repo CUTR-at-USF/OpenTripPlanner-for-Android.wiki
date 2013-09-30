@@ -2,32 +2,55 @@
 
 <img src="https://github.com/CUTR-at-USF/OpenTripPlanner-for-Android/wiki/OTPAndroidRobot.png" width="124" height="148" align=right />
 
-This project is an open-source Android client for the [OpenTripPlanner project](http://www.opentripplanner.org).  It is designed to interface with any OpenTripPlanner server via the [OTP RESTful API](http://www.opentripplanner.org/apidoc/), implemented in the OTP _opentripplanner-api-webapp_ project.
+This project is an [open-source](http://www.apache.org/licenses/LICENSE-2.0.html) Android client for the [OpenTripPlanner project](http://www.opentripplanner.org).  It is designed to interface with any OpenTripPlanner server via the [OTP RESTful API](http://www.opentripplanner.org/apidoc/), implemented in the OTP [_opentripplanner-api-webapp_ project](https://github.com/openplans/OpenTripPlanner/tree/master/opentripplanner-api-webapp).
 
 A list of public OTP servers is kept in the [OTP Server Directory](https://docs.google.com/spreadsheet/ccc?key=0AgWy8ujaGosCdDhxTC04cUZNeHo0eGFBQTBpU2dxN0E&hl=en_US&authkey=CK-H__IP#gid=1) (a Google Docs spreadsheet), and all mobile clients will be able to plan trips automatically using whichever server is appropriate for their current location.  Please contact Sean Barbeau at barbeau@cutr dot usf.edu if you'd like to add your OTP server to the directory.
 
+##Download the App!
+
+Download the app via the [Google Play store](https://play.google.com/store/apps/details?id=edu.usf.cutr.opentripplanner.android).
+
+[![Google Play logo](http://www.android.com/images/brand/android_app_on_play_logo_large.png)](https://play.google.com/store/apps/details?id=edu.usf.cutr.opentripplanner.android)
+
+See the [Release Notes](https://github.com/CUTR-at-USF/OpenTripPlanner-for-Android/wiki/Release-Notes) for version details.
+
 ##Currently implemented features
-* Receive trip plans from OTP server and draw path on map
+* Plan trips via bus, bike, and walk that are linked together using any OTP server
 <img src="https://github.com/CUTR-at-USF/OpenTripPlanner-for-Android/wiki/OTP_Android_screenshots.png" width="283" height="490" align=right />
 * Draggable markers for start/end locations
-* Sliding panels to maximize screen space
-* Map with multi-touch support and various tile providers
-* Can provide a custom URL to any OTP API
-* GPS is _not_ required for trip planning
-* Options to change wheelchair accessibility, max walk distance, map tile provider, etc
-* Geo-coding
-* Display directions on separate screen
+* Draw path on map with markers for transitioning modes, to show info for the next mode, place and time when tapped.
+* Map multi-touch support
+* Sliding panel for trip options
+* Display list of directions on separate screen
+* Options for various map tile providers including OSM and Google.
+* Options for various Point-of-Interest search, including geo-coding, providers
+* Auto detection of proper OTP server based on geographic extents metadata from Google Docs directory (Can also use a custom URL to any OTP API)
+* Options to change wheelchair accessibility, max walk distance, etc.
+* Feedback email for Android client maintainer or to particular OTP server maintainer
+* Working across multiple OTP server REST API versions
+* Bike custom trip options (called "Bike triangle" on the OTP website), allowing custom bike trips to balance how quick, flat, and "bike-friendly" trip results are
+* Date and time support to plan a trip to an specific departure/arrival time.
+* Low battery consumption using the optimized "Google Play Services" for retrieve user's location.
 
 ##Planned features
 * Add elevation graph
-* Auto detection of proper OTP server based on geographic extents metadata from Google Docs directory
 * Real-time navigation support, including auto-rerouting
 * Text-to-Speech directions
-* Feedback form for Android client maintainer or to particular OTP server maintainer
 * Text localization
+* Favorites management for most common departures/destinations.
+
+See our ["Issues" page](https://github.com/CUTR-at-USF/OpenTripPlanner-for-Android/issues?page=1&state=open) for a full list of planned features, which are labeled with an "Enhancements" tag.
 
 ###Presentations
 Check out a [presentation](https://docs.google.com/leaf?id=0B8oU647elPShNWI2NDA4NzEtMjNmZC00MTczLTg4YTAtZWExMzMwNmU0NTU3&hl=en_US&pli=1) about this app from the 2011 OpenTripPlanner Workshop in Portland, Oregon (starting on slide 33).
 
-###Contributions
+## Developers
+If you'd like to get your own version of the app working based on the source code, check out our [Developer Guide page](https://github.com/CUTR-at-USF/OpenTripPlanner-for-Android/wiki/Developer-Guide).
+
 We'd love to work with other developers who might be interested in knocking off one or two of the above planned features.  Please let us know if you're interested in helping out by emailing Sean Barbeau at barbeau@cutr dot usf.edu.
+
+OpenTripPlanner for Android source code  (i.e., this Github repo) is licensed under the [Apache 2.0 license](http://www.apache.org/licenses/LICENSE-2.0.html).  OTP Android uses classes from the main OTP project to aid in the deserialization of OTP REST API responses.  These classes are maintained in a [separate Github project](https://github.com/CUTR-at-USF/opentripplanner-pojos/wiki), are licensed under the [L-GPL license](http://www.gnu.org/licenses/lgpl-3.0.txt) per the [main OTP project](https://github.com/openplans/OpenTripPlanner/wiki).
+
+Some development was done as part of the [Google Summer of Code 2013 OTP for Android project](https://github.com/CUTR-at-USF/OpenTripPlanner-for-Android/wiki/Google-Summer-of-Code-2013)!
+
+**Mailing List** - [OpenTripPlanner Developer list](https://groups.google.com/forum/#!forum/opentripplanner-dev) - Just be sure to mention "OTP Android" in the subject line.
