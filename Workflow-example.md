@@ -192,36 +192,47 @@ The only changes made to this last version is a trivial function to change the b
 ## Request
 There are two different ways to trigger geocoding, pressing "done" button in the sliding keyboard when the end location is entered or pressing the "plan trip" button (actually with a magnifying glass icon). In the first case geocoding will be processed if is needed running `OTPGeocoding` task and running the request when the callback for the geocoding result is activated, only if this callback receives a valid result.
 
+#### Diagram
+
+![Trip request detailed] (https://docs.google.com/drawings/d/1uLA8o69KI80dPV-VxmEesuVs5eBaT9jj5uqt4lKVYH0/pub?w=1127&h=887)
+
+#### Detailed explanation
+
 1. User taps on UI button for plan trip.
 
-2. `MainFragment` callback is activated.
+2. `MainFragment` callback is activated: If an old route is drawn in the map it's removed.
+    * The process stops and user is informed of the failure if:
+        * Start or end location are not set.
+        * Both locations are the some (actually it only detects this if both are "MyLocation").
+        * "MyLocation" is used but user's location can not be retrieved.
 
-3. If an old route is drawn in the map it's removed.
-
-4. The process stops and user is informed of the failure if:
-    * Start or end location are not set.
-    * Both locations are the some (actually it only detects this if both are "MyLocation").
-    * "MyLocation" is used but user's location can not be retrieved.
-
-5. All parameters are gathered. And included in a `Request` object of the OTP backend through `opentripplanner-pojos` helper project. This class organizes introduced parameters so is more easy to retrieve them when the URL will be created and also shows all the possible parameters for a request. Parameters are obtained from:
+3. All parameters are gathered. And included in a `Request` object of the OTP backend through `opentripplanner-pojos` helper project. This class organizes introduced parameters so is more easy to retrieve them when the URL will be created and also shows all the possible parameters for a request. Parameters are obtained from:
     * Fields of `MainFragment`.
     * Travel mode and trip type that are directly obtained from the respective listviews.
     * Max walk distance and accessible routes are retrieved from the preferences, were are stored. 
 
-6. A weak reference to the activity is obtained (because of the reasons explained in [task section of App structure] (https://github.com/CUTR-at-USF/OpenTripPlanner-for-Android/wiki/App-structure#asynchronous-tasks)) and `TripRequest` task is created and executed.
+4. A weak reference to the activity is obtained (because of the reasons explained in [task section of App structure] (https://github.com/CUTR-at-USF/OpenTripPlanner-for-Android/wiki/App-structure#asynchronous-tasks)) and `TripRequest` task is created and executed. Keyboard is hidden to have the map full screen as it's no longer needed.
 
-7. Keyboard is hidden to have the map full screen as it's no longer needed.
+5. `TripRequest` tasks creates a waiting dialog in `onPreExecute` method, before starting real execution to give the user feedback that the request has been started. 
 
-8. `TripRequest` tasks creates a waiting dialog in `onPreExecute` method, before starting real execution to give the user feedback that the request has been started. 
+6. `Request` object is used to create the actual URL for the request to the selected server and the task requests this URL.
 
-9. `Request` object is used to create the actual URL for the request to the selected server and the task requests this URL.
+7. A "JSON" object is obtained in response from the server.
 
-10. A "JSON" object is obtained in response from the server and is mapped with Jackson to the `Response` class of `opentripplanner-pojos`. If there is an error with this mapping the exception will be captured and the user will be informed. In the last release of the app, normal trip panning errors ("as trip out of boundaries") are detected as this point as the actual Jackson configuration with `opentripplanner-pojos` can't make the mapping of the `PlannerError` class to have a detailed output of the error and triggers an exception.
+8. Received object is mapped with Jackson to the `Response` class of `opentripplanner-pojos`. 
+    * If there is an error with this mapping the exception will be captured and the user will be informed. In the last release of the app, normal trip panning errors ("as trip out of boundaries") are detected as this point as the actual Jackson configuration with `opentripplanner-pojos` can't make the mapping of the `PlannerError` class to have a detailed output of the error and triggers an exception.
 
-11. If response was obtained correctly it's passed to the task callback and the task finishes it's execution.
+9. Waiting dialog created in `onPreExecute` method is dismissed. 
 
-12. `MainFragment` receives the callback:
-    * [Itineraries] (http://opentripplanner.org/javadoc/0.9.2/org/opentripplanner/api/model/Itinerary.html)  and [legs] (http://opentripplanner.org/javadoc/0.9.2/org/opentripplanner/api/model/Leg.html) for them are analyzed and route is drawn to the map:
+10. If response was obtained correctly it's passed to the task callback and the task finishes it's execution.
+
+11. `MainFragment` receives the callback:
+    * [Itineraries] (http://opentripplanner.org/javadoc/0.9.2/org/opentripplanner/api/model/Itinerary.html)  and [legs] (http://opentripplanner.org/javadoc/0.9.2/org/opentripplanner/api/model/Leg.html) for them are analyzed and route values are stored.
+
+12. Itineraries are passed to `FragmentListener` to make them available to other activities and fragments that use this listener (as the step-by-step directions).
+
+13. Route is displayed in the UI:
+    * Route is drawn to the map:
         * A polyline displaying all the route.
         * Mode markers to each mode of transport change informing of:
             * Transit segment: time of departure, head-sign of the transport and time of departure.
@@ -229,10 +240,7 @@ There are two different ways to trigger geocoding, pressing "done" button in the
         * Map is centered and zoomed to just fit all the trip in the screen.
 distance to get there.
     * Itineraries spinner from the bottom of the UI is filled with received itineraries.
-    * Itineraries are passed to `FragmentListener` to make them available to other activities and fragments that use this listener (as the step-by-step directions).
     * Start/end location are copied to detach them from text boxes and remember origin and destination for the trip.
-
-13. finish!
 
 
 <img align="center" width="200"  hspace="5" vspace="5"  src="https://googledrive.com/host/0B-CT_8JPFXYxendsLUlNdmhwRWs/Screenshot_2013-09-22-21-42-00.png"/>
