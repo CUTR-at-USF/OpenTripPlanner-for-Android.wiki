@@ -18,7 +18,7 @@ See the [Release Notes](https://github.com/CUTR-at-USF/OpenTripPlanner-for-Andro
 <img src="https://github.com/CUTR-at-USF/OpenTripPlanner-for-Android/wiki/DeviceArt1-cropped.png" width="338" height="525" align=right />
 * Plan trips via bus, bike, and walk that are linked together (i.e., multi-modal trips)
 * Draggable markers for start/end locations
-* Sliding panel for trip options, including bike custom trip options (called "Bike triangle" on the OTP website), allowing custom bike trips to balance how quick, flat, and "bike-friendly" trip results are
+* Sliding panel for trip options, including bike options (called "Bike triangle" on the OTP website), allowing custom bike trips to balance how quick, flat, and "bike-friendly" trip results are
 * Options to change wheelchair accessibility, max walk distance, etc.
 * Trip itinerary displayed both on the map with markers for transitioning modes, to show info for the next mode, place and time when tapped, as well as a list of step-by-step directions.
 * Options for various map tile providers including OSM and Google.
