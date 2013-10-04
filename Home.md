@@ -17,20 +17,16 @@ See the [Release Notes](https://github.com/CUTR-at-USF/OpenTripPlanner-for-Andro
 ##Currently implemented features
 <img src="https://github.com/CUTR-at-USF/OpenTripPlanner-for-Android/wiki/DeviceArt1.png" width="344" height="598" align=right />
 * Plan trips via bus, bike, and walk that are linked together using any OTP server
+* Options to change wheelchair accessibility, max walk distance, etc.
 * Draggable markers for start/end locations
-* Draw path on map with markers for transitioning modes, to show info for the next mode, place and time when tapped.
-* Map multi-touch support
-* Sliding panel for trip options
-* Display list of directions on separate screen
+* Sliding panel for trip options, including bike custom trip options (called "Bike triangle" on the OTP website), allowing custom bike trips to balance how quick, flat, and "bike-friendly" trip results are
+* Trip itinerary displayed both on the map with markers for transitioning modes, to show info for the next mode, place and time when tapped, as well as a list of step-by-step directions.
 * Options for various map tile providers including OSM and Google.
 * Options for various Point-of-Interest search, including geo-coding, providers
-* Auto detection of proper OTP server based on geographic extents metadata from Google Docs directory (Can also use a custom URL to any OTP API)
-* Options to change wheelchair accessibility, max walk distance, etc.
+* Auto detection of proper OTP server based on geographic extents metadata from Google Docs directory across multiple OTP server API versions (Can also use a custom URL to any OTP API) 
 * Feedback email for Android client maintainer or to particular OTP server maintainer
-* Working across multiple OTP server REST API versions
-* Bike custom trip options (called "Bike triangle" on the OTP website), allowing custom bike trips to balance how quick, flat, and "bike-friendly" trip results are
 * Date and time support to plan a trip to an specific departure/arrival time.
-* Low battery consumption using the optimized "Google Play Services" for retrieve user's location.
+* Saves your battery! Low energy consumption by using the [Google Play Services fused location provider](https://developer.android.com/google/play-services/location.html) for the user's location.
 
 ##Planned features
 * Add elevation graph
