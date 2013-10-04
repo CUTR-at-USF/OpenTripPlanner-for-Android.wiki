@@ -28,7 +28,7 @@ See the [Release Notes](https://github.com/CUTR-at-USF/OpenTripPlanner-for-Andro
 * Date and time support to plan a trip to an specific departure/arrival time.
 * Saves your battery! Low energy consumption by using the [Google Play Services fused location provider](https://developer.android.com/google/play-services/location.html) for location information.
 
-##Planned features
+###Planned features
 * Add elevation graph
 * Real-time navigation support, including auto-rerouting
 * Text-to-Speech directions
