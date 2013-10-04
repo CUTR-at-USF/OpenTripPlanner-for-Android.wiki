@@ -14,7 +14,7 @@ Download the app via the [Google Play store](https://play.google.com/store/apps/
 
 See the [Release Notes](https://github.com/CUTR-at-USF/OpenTripPlanner-for-Android/wiki/Release-Notes) for version details.
 
-## Features
+## Current Features
 <img src="https://github.com/CUTR-at-USF/OpenTripPlanner-for-Android/wiki/DeviceArt1-cropped.png" width="338" height="525" align=right />
 * Plan trips via bus, bike, and walk that are linked together (i.e., multi-modal trips)
 * Draggable markers for start/end locations
