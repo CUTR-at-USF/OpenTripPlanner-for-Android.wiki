@@ -50,3 +50,7 @@ OpenTripPlanner for Android source code  (i.e., this Github repo) is licensed un
 Some development was done as part of the [Google Summer of Code 2013 OTP for Android project](https://github.com/CUTR-at-USF/OpenTripPlanner-for-Android/wiki/Google-Summer-of-Code-2013)!
 
 **Mailing List** - [OpenTripPlanner Developer list](https://groups.google.com/forum/#!forum/opentripplanner-dev) - Just be sure to mention "OTP Android" in the subject line.
+
+## Acknowledgements
+
+Please see our [Acknowledgements page](https://github.com/CUTR-at-USF/OpenTripPlanner-for-Android/wiki/Acknowledgements)!
