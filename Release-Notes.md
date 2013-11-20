@@ -1,4 +1,4 @@
-* **v2.0.2** - Bug fixes and user interface improvements, including restoring menus for devices without physical menu button and automatic refresh of supported regions.
+* **v2.0.2** - Bug fixes and user interface improvements, including restoring menu access for devices without physical menu button and automatic refresh of supported regions.
 * **v2.0.1** - Many bug fixes and other improvements, including added support for new regions, and some previously supported regions too (see [Google Play description](https://play.google.com/store/apps/details?id=edu.usf.cutr.opentripplanner.android)), tap map popups to see directions for that stop, translated step-by-step directions, fixed tiny home screen icons, added German translations
 * **v2.0.0** - Moved to Google Play Services and Maps API V2, along with improvement of UI. Added "bike triangle" and "date & time" support. Bug fixes.
 * **v1.0.4** - Added support for Portland, OR.  Bug fixes.
