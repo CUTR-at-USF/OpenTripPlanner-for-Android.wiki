@@ -46,7 +46,11 @@ In our current architecture, each region is responsible for maintaining their ow
 
 When you have an OTP server setup for your region, note that there is a "Custom Server URL" option in the OTP Android app Settings.  You can test to make sure everything works in the app by entering your server URL in this box (e.g., `http://opentripplanner.usf.edu/opentripplanner-api-webapp/ws`).
 
+Please be sure to check out the ["Testing the app with your own OTP Server" page in the Developer Guide](https://github.com/CUTR-at-USF/OpenTripPlanner-for-Android/wiki/Developer-Guide#testing-the-app-with-your-own-otp-server) for more details.
+
 After you've tested to make sure OTP Android works with your server, just contact the OTP Developers Group requesting to add your server to the app, and we'll make it available to all OTP Android users by adding it to the [OBA Server Directory](https://docs.google.com/spreadsheet/ccc?key=0AgWy8ujaGosCdDhxTC04cUZNeHo0eGFBQTBpU2dxN0E&usp=drive_web&authkey=CK-H__IP&authkey=CK-H__IP#gid=0)
+
+
 
 ## Developers
 If you'd like to get your own version of the app working based on the source code, check out our [Developer Guide page](https://github.com/CUTR-at-USF/OpenTripPlanner-for-Android/wiki/Developer-Guide).
