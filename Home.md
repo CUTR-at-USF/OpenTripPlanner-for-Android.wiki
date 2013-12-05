@@ -42,9 +42,9 @@ Check out a [presentation](https://docs.google.com/leaf?id=0B8oU647elPShNWI2NDA4
 
 ## Adding your region to OTP Android
 
-In our current architecture, each region is responsible for maintaining their own OTP server.  So, you'd need to set up a new OTP instance as specified at https://github.com/opentripplanner/OpenTripPlanner/wiki (like normal).
+In our current architecture, each region is responsible for maintaining their own OTP server.  So, you'd need to set up a new OTP server instance as specified at https://github.com/opentripplanner/OpenTripPlanner/wiki (like normal).
 
-When you have this setup, note that there is a "Custom Server URL" option in the OTP Android app Settings.  You can test to make sure everything works in the app by entering your server URL in this box (e.g., `http://opentripplanner.usf.edu/opentripplanner-api-webapp/ws`).
+When you have an OTP server setup for your region, note that there is a "Custom Server URL" option in the OTP Android app Settings.  You can test to make sure everything works in the app by entering your server URL in this box (e.g., `http://opentripplanner.usf.edu/opentripplanner-api-webapp/ws`).
 
 After you've tested to make sure OTP Android works with your server, just contact the OTP Developers Group requesting to add your server to the app, and we'll make it available to all OTP Android users by adding it to the [OBA Server Directory](https://docs.google.com/spreadsheet/ccc?key=0AgWy8ujaGosCdDhxTC04cUZNeHo0eGFBQTBpU2dxN0E&usp=drive_web&authkey=CK-H__IP&authkey=CK-H__IP#gid=0)
 
