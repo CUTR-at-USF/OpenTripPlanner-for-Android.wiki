@@ -1,3 +1,5 @@
+These instructions are for OTP Android v2.0.2 and lower, which used Maven and Eclipse for building and an IDE.  Check out the main [Developer's Guide](https://github.com/CUTR-at-USF/OpenTripPlanner-for-Android/wiki/Developer-Guide) to build the newest version of the project, which uses Gradle and Android Studio.
+
 ## Getting Started
 
 First, you'll need a JDK installed.  We recommend [JDK 1.6](http://www.oracle.com/technetwork/java/javase/downloads/index.html).
