@@ -28,13 +28,15 @@ Before diving into the source, its helpful to understand the different pieces th
 
 ## Getting Started
 
-First, you'll need a JDK installed.  We recommend [JDK 1.6](http://www.oracle.com/technetwork/java/javase/downloads/index.html).
+If you're interested in building v2.0.2 or lower, please see [Build Instructions (v2.0.2 and lower)](https://github.com/CUTR-at-USF/OpenTripPlanner-for-Android/wiki/Build-Instructions-(v2.0.2-and-lower)), which was based on Eclipse and Maven.
 
-Next, we suggest you use [Eclipse](http://www.eclipse.org/downloads/) for an IDE (The "EE" version is suggested).  You'll also need the [Android SDK](http://developer.android.com/sdk/index.html) and [Android Plugin for Eclipse](http://developer.android.com/sdk/installing/installing-adt.html).  Libraries and dependencies are managed using [Maven] (http://eclipse.org/m2e/).  Note that you'll need to install the [m2e Android Maven plugin](http://rgladwell.github.com/m2e-android/) in Eclipse.
+We are now using Gradle and Android Studio for the build process and IDE, respectively.
+
+First, you'll need a JDK installed.  We recommend [JDK 1.7](http://www.oracle.com/technetwork/java/javase/downloads/index.html).
 
 ### Getting the code
 
-The OTP Android app code is versioned using Git, so you can use your favorite Git client or the [Eclipse Git Plugin "EGit"](http://www.eclipse.org/egit/download/) to clone the OTP Android repository
+The OTP Android app code is versioned using Git, so you can use your favorite Git client or the [integrated Android Studio Git support) to clone the OTP Android repository
 
 Here's our Github repo:
 
@@ -42,19 +44,11 @@ Here's our Github repo:
 
 If you plan on submitting improvements, we suggest you fork our project (instead of cloning our repo directly) and work off of your forked repo so you can commit to your own OTP Android repository and use Github's Pull Request feature to submit improvements for our review.
 
-Then, in Eclipse do "File->Import->Maven->Existing Maven Projects", and point to the directory where you cloned the repo.
-
 ### Building and running the project
 
 You'll need your own [Google Places API](https://developers.google.com/places/documentation/) key to point-of-interest search.  Follow the "Setting up your own Google Places API key" directions in the next section to set up your key.
 
-Last step is to import the "Google Play Services" library project, which is also included in the Git repository: 
-
-1. In Eclipse, go to `File->Import->Existing Android Code Into Workspace`.
-2. Browse to the `google-play-services_lib` subdirectory in the project, and click `Finish`
-2. Double-check that the `OpenTripPlannerAndroid` has this project listed as a library project by right-clicking on project, then `Properties`, then click on `Android` category in the left column.  If `google-play-services_lib` isn't listed as a library, click on `Add...` and add it.
-
-Finally, use the normal Eclipse "Clean and build" process.  Build the `google-play-services_lib` project first, and then the main `OpenTripPlannerAndroid` project.
+Next, follow the [README file](https://github.com/CUTR-at-USF/OpenTripPlanner-for-Android/blob/master/README.md) build instructions.
 
 Then, run the Android project on your device or an Android emulator (emulator should be at least Android 4.2.2 to work with Play Services).
 
@@ -64,7 +58,7 @@ Then, run the Android project on your device or an Android emulator (emulator sh
 
 To use the [Google Places API](https://developers.google.com/places/documentation/), you need a developer key.  This key should be your own private key, so by default we don't include a key in the repository.
 
-To add your own key, create a text file “res/raw/googleplaceskey.txt” in the Android project that contains only your developer key in plain text.  The app will [check for this key file](https://github.com/CUTR-at-USF/OpenTripPlanner-for-Android/blob/master/src/edu/usf/cutr/opentripplanner/android/tasks/OTPGeocoding.java#L150) when using the Google Places API, and if the key exists the app will use it.
+To add your own key, create a text file “opentripplanner-android/src/main/res/raw/googleplaceskey.txt” in the Android project that contains only your developer key in plain text.  The app will [check for this key file](https://github.com/CUTR-at-USF/OpenTripPlanner-for-Android/blob/master/opentripplanner-android/src/main/java/edu/usf/cutr/opentripplanner/android/tasks/OTPGeocoding.java#L193) when using the Google Places API, and if the key exists the app will use it.
 
 #### Testing the app with your own OTP Server
 
@@ -109,9 +103,7 @@ We separate the Plain Old Java Objects (POJOs) used in the deserialization of th
 
 ## Troubleshooting
 
-If you hit a compilation problem in Eclipse, we recommend cleaning your application, then shutting down Eclipse.  Restart Eclipse, and then build the project.  This solves most issues.
-
-If you get a bunch of compilation issues, be sure you have the google-play-services_lib project imported and open in Eclipse (see above "Building and Running..." instructions).  Also double-check that the project is targeting Android 4.3 SDK tools (`Properties->Android->Project Build Target`), which also means you need to install this platform as part of your Android SDK.  Sometimes Eclipse imports a project and changes this `Project Build Target` to a lower Android version, which then causes Eclipse to show build errors.
+See the [README](https://github.com/CUTR-at-USF/OpenTripPlanner-for-Android/blob/master/README.md) for Troubleshooting details for Gradle and Android Studio.
 
 If you want to quickly test OTP server request/responses from an Android client, you might want to check out our ["OTP Java Client Test" project](https://github.com/CUTR-at-USF/OTP-Java-Client/wiki).  We developed this to help save development time during the iterative API testing process, as on start-up it automatically send a request to a hard-coded REST URL and immediately gives a response if it was successful.  This saves time over doing the same testing process manually in the main OTP for Android app.
 
