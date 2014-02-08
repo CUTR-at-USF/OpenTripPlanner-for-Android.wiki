@@ -28,11 +28,11 @@ Before diving into the source, its helpful to understand the different pieces th
 
 ## Getting Started
 
-If you're interested in building v2.0.2 or lower, please see [Build Instructions (v2.0.2 and lower)](https://github.com/CUTR-at-USF/OpenTripPlanner-for-Android/wiki/Build-Instructions-(v2.0.2-and-lower)), which was based on Eclipse and Maven.
-
-We are now using Gradle and Android Studio for the build process and IDE, respectively.
+We are using Gradle and Android Studio for the build process and IDE, respectively.
 
 First, you'll need a JDK installed.  We recommend [JDK 1.7](http://www.oracle.com/technetwork/java/javase/downloads/index.html).
+
+(*If you're interested in building v2.0.2 or lower, please see [Build Instructions (v2.0.2 and lower)](https://github.com/CUTR-at-USF/OpenTripPlanner-for-Android/wiki/Build-Instructions-(v2.0.2-and-lower)), which was based on Eclipse and Maven.*)
 
 ### Getting the code
 
