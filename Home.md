@@ -44,7 +44,7 @@ Check out a [presentation](https://docs.google.com/leaf?id=0B8oU647elPShNWI2NDA4
 
 In our current architecture, each region is responsible for maintaining their own OTP server.  So, you'd need to set up a new OTP server instance as specified at https://github.com/opentripplanner/OpenTripPlanner/wiki (like normal).
 
-When you have an OTP server setup for your region, note that there is a "Custom Server URL" option in the OTP Android app Settings.  You can test to make sure everything works in the app by entering your server URL in this box (e.g., `http://opentripplanner.usf.edu/opentripplanner-api-webapp/ws`).
+When you have an OTP server setup for your region, note that there is a "Custom Region URL" option in the OTP Android app Settings.  You can test to make sure everything works in the app by entering your server URL in this box (e.g., `http://opentripplanner.usf.edu/opentripplanner-api-webapp/ws`, or `http://opentripplanner.usf.edu/otp-rest-servlet/ws`).
 
 Please be sure to check out the ["Testing the app with your own OTP Server" page in the Developer Guide](https://github.com/CUTR-at-USF/OpenTripPlanner-for-Android/wiki/Developer-Guide#testing-the-app-with-your-own-otp-server) for more details.
 
