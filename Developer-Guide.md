@@ -36,7 +36,7 @@ First, you'll need a JDK installed.  We recommend [JDK 1.7](http://www.oracle.co
 
 ### Getting the code
 
-The OTP Android app code is versioned using Git, so you can use your favorite Git client or the [integrated Android Studio Git support) to clone the OTP Android repository
+The OTP Android app code is versioned using Git, so you can use your favorite Git client or the integrated Android Studio Git support to clone the OTP Android repository
 
 Here's our Github repo:
 
