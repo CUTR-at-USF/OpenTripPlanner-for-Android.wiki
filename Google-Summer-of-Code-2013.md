@@ -11,7 +11,7 @@ More important achievements of this work have been:
 - Added "date & time" support. Now the requests can be adjusted with this parameter and time information of the retrieved trip is shown in all components of the app.
 - Added bike parameters support. Now the app takes profit of one of the major points of OTP in comparison with other alternatives.
 
-Weekly reports, so far:
+Weekly reports:
 
 [Week #1] (https://groups.google.com/d/msg/opentripplanner-dev/2r-19mRSH1Q/0SBZkmEwQlYJ)
 
