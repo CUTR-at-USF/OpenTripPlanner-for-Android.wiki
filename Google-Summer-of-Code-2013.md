@@ -37,6 +37,6 @@ Weekly reports, so far:
 
 [Week #13] (https://groups.google.com/d/msg/opentripplanner-dev/yuHU8BeXnuE/nY6d0Q3kP2YJ)
 
-Week #14
+[Week #14] (https://groups.google.com/d/msg/opentripplanner-dev/vw_KujGI8Tg/siEEldMzmkgJ)
 
 
