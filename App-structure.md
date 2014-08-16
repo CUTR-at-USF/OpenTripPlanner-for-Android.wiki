@@ -61,8 +61,6 @@ Most of the information obtained from the server will be updated and displayed h
 
 As this class stores most of the app information it take cares of save and restore everything on app restarts.
 
-User's location is obtained here. For retrieving it LocationClient  
-
 ### `DirectionListFragment`
 
 Activates and manages the step-by-step directions. 
