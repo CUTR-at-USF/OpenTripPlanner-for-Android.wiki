@@ -33,7 +33,7 @@ At this point the previous state of the app if is not a fresh start is restored.
 
 ### Connection of the Location Client
 
-Note that this part will be repeated each time the app is stopped and then is resumed and comes from the background again, because the client is disconnected in onStop and connected back in onStart method, part of the [Android lifecycle] (http://developer.android.com/guide/components/fragments.html#Lifecycle).
+Note that this part will be repeated each time the app comes from the background, because the method is triggered in onStart method, part of the [Android lifecycle] (http://developer.android.com/guide/components/fragments.html#Lifecycle).
 
 * A connection to LocationClient is requested in OnStart method of the fragment, setting this fragment to receive the callbacks derived from the connection.
 
