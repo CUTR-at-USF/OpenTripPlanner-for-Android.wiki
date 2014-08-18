@@ -190,7 +190,7 @@ The only changes made to this last version is a trivial function to change the b
 <img align="center" width="200"  hspace="5" vspace="5"  src="https://googledrive.com/host/0B-CT_8JPFXYxendsLUlNdmhwRWs/Screenshot_2013-09-22-21-43-23.png"/>
 
 ## Request
-There are two different ways to trigger geocoding, pressing "done" button in the sliding keyboard when the end location is entered or pressing the "plan trip" button (actually with a magnifying glass icon). In the first case geocoding will be processed if is needed running `OTPGeocoding` task and running the request when the callback for the geocoding result is activated, only if this callback receives a valid result.
+There are two different ways to trigger routing process, pressing "done" button in the sliding keyboard when the end location is entered or pressing the "plan trip" button (actually with a magnifying glass icon). In the first case geocoding will be processed if is needed running `OTPGeocoding` task and running the request when the callback for the geocoding result is activated, only if this callback receives a valid result.
 
 #### Diagram
 
