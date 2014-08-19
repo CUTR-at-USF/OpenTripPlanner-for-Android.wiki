@@ -220,7 +220,7 @@ There are two different ways to trigger routing process, pressing "done" button 
 7. A "JSON" object is obtained in response from the server.
 
 8. Received object is mapped with Jackson to the `Response` class of `opentripplanner-pojos`. 
-    * If there is an error with this mapping the exception will be captured and the user will be informed. In the last release of the app, normal trip panning errors ("as trip out of boundaries") are detected as this point as the actual Jackson configuration with `opentripplanner-pojos` can't make the mapping of the `PlannerError` class to have a detailed output of the error and triggers an exception.
+    * If there is an error with this mapping the exception will be captured and the user will be informed.
 
 9. Waiting dialog created in `onPreExecute` method is dismissed. 
 
