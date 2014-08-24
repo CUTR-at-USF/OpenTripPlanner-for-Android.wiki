@@ -25,7 +25,9 @@ Weekly reports:
 
 [Week #6] (https://groups.google.com/d/msg/opentripplanner-dev/rtvIfuiwAFE/-a2YuvGxHSYJ)
 
-[Week #8] (https://groups.google.com/d/msg/opentripplanner-dev/FX4n52vSiAo/BNTjSAltid4J)
+[Week #7] (https://groups.google.com/d/msg/opentripplanner-dev/FX4n52vSiAo/BNTjSAltid4J)
+
+[Week #8] (https://groups.google.com/d/msg/opentripplanner-dev/HbntE4dPnkU/esEq05tFwj8J)
 
 [Week #9] (https://groups.google.com/d/msg/opentripplanner-dev/e9WLwd7tZAs/hdRDVikoppMJ)
 
@@ -38,5 +40,4 @@ Weekly reports:
 [Week #13] (https://groups.google.com/d/msg/opentripplanner-dev/yuHU8BeXnuE/nY6d0Q3kP2YJ)
 
 [Week #14] (https://groups.google.com/d/msg/opentripplanner-dev/vw_KujGI8Tg/siEEldMzmkgJ)
-
 
