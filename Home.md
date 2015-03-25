@@ -4,7 +4,7 @@
 
 This project is an [open-source](http://www.apache.org/licenses/LICENSE-2.0.html) Android client for the [OpenTripPlanner project](http://www.opentripplanner.org).  It is designed to interface with any OpenTripPlanner server via the [OTP RESTful API](http://docs.opentripplanner.org/apidoc/).
 
-A list of public OTP servers is kept in the [OTP Server Directory](https://docs.google.com/spreadsheet/ccc?key=0AgWy8ujaGosCdDhxTC04cUZNeHo0eGFBQTBpU2dxN0E&hl=en_US&authkey=CK-H__IP#gid=1) (a Google Docs spreadsheet), and all mobile clients will be able to plan trips automatically using whichever server is appropriate for their current location.
+A list of public OTP servers is kept in the [OTP Server Directory](https://docs.google.com/spreadsheet/ccc?key=0AgWy8ujaGosCdDhxTC04cUZNeHo0eGFBQTBpU2dxN0E&hl=en_US&authkey=CK-H__IP#gid=1) (a Google Docs spreadsheet), and the mobile app is able to plan trips automatically using whichever server is appropriate for the current location of the user.
 
 ##Download the App!
 
