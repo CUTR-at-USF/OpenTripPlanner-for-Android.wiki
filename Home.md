@@ -1,4 +1,4 @@
-#OpenTripPlanner for Android
+# OpenTripPlanner for Android
 
 <img src="https://github.com/CUTR-at-USF/OpenTripPlanner-for-Android/wiki/OTPAndroidRobot.png" width="124" height="148" align=right />
 
@@ -6,7 +6,7 @@ This project is an [open-source](http://www.apache.org/licenses/LICENSE-2.0.html
 
 A list of public OTP servers is kept in the [OTP Server Directory](https://docs.google.com/spreadsheet/ccc?key=0AgWy8ujaGosCdDhxTC04cUZNeHo0eGFBQTBpU2dxN0E&hl=en_US&authkey=CK-H__IP#gid=1) (a Google Docs spreadsheet), and the mobile app is able to plan trips automatically using whichever server is appropriate for the current location of the user.
 
-##Download the App!
+## Download the App!
 
 Download the app via the [Google Play store](https://play.google.com/store/apps/details?id=edu.usf.cutr.opentripplanner.android).
 
@@ -28,7 +28,7 @@ See the [Release Notes](https://github.com/CUTR-at-USF/OpenTripPlanner-for-Andro
 * Date and time support to plan a trip to an specific departure/arrival time.
 * Saves your battery! Low energy consumption by using the [Google Play Services fused location provider](https://developer.android.com/google/play-services/location.html) for location information.
 
-###Future features
+## Future features
 * Add elevation graph
 * Real-time navigation support, including auto-rerouting
 * Text-to-Speech directions
@@ -37,7 +37,7 @@ See the [Release Notes](https://github.com/CUTR-at-USF/OpenTripPlanner-for-Andro
 
 See our ["Issues" page](https://github.com/CUTR-at-USF/OpenTripPlanner-for-Android/issues?page=1&state=open) for a full list of planned features, which are labeled with an "Enhancements" tag.
 
-###Presentations
+## Presentations
 Check out a [presentation](https://docs.google.com/leaf?id=0B8oU647elPShNWI2NDA4NzEtMjNmZC00MTczLTg4YTAtZWExMzMwNmU0NTU3&hl=en_US&pli=1) about this app from the 2011 OpenTripPlanner Workshop in Portland, Oregon (starting on slide 33).
 
 ## Adding your region to OTP Android
@@ -49,8 +49,6 @@ When you have an OTP server setup for your region, note that there is a "Custom 
 Please be sure to check out the ["Testing the app with your own OTP Server" page in the Developer Guide](https://github.com/CUTR-at-USF/OpenTripPlanner-for-Android/wiki/Developer-Guide#testing-the-app-with-your-own-otp-server) for more details.
 
 After you've tested to make sure OTP Android works with your server, just contact the OTP Developers Group requesting to add your server to the app, and we'll make it available to all OTP Android users by adding it to the [OTP Server Directory](https://docs.google.com/spreadsheet/ccc?key=0AgWy8ujaGosCdDhxTC04cUZNeHo0eGFBQTBpU2dxN0E&usp=drive_web&authkey=CK-H__IP&authkey=CK-H__IP#gid=0)
-
-
 
 ## Developers
 If you'd like to get your own version of the app working based on the source code, check out our [Developer Guide page](https://github.com/CUTR-at-USF/OpenTripPlanner-for-Android/wiki/Developer-Guide).
