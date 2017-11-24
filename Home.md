@@ -4,7 +4,7 @@
 
 This project is an [open-source](http://www.apache.org/licenses/LICENSE-2.0.html) Android client for the [OpenTripPlanner project](http://www.opentripplanner.org).  It is designed to interface with any OpenTripPlanner server via the [OTP RESTful API](http://docs.opentripplanner.org/apidoc/).
 
-A list of public OTP servers is kept in the [OTP Server Directory](https://docs.google.com/spreadsheet/ccc?key=0AgWy8ujaGosCdDhxTC04cUZNeHo0eGFBQTBpU2dxN0E&hl=en_US&authkey=CK-H__IP#gid=1) (a Google Docs spreadsheet), and the mobile app is able to plan trips automatically using whichever server is appropriate for the current location of the user.
+A list of public OTP servers is kept in the [OTP Server Directory](https://docs.google.com/spreadsheets/d/1QMPfDQy8E6oLBqsv41oEqb7pFvB2fpZpQRnK3grlKf8/edit?authkey=CK-H__IP&hl=en_US&hl=en_US&authkey=CK-H__IP#gid=1) (a Google Docs spreadsheet), and the mobile app is able to plan trips automatically using whichever server is appropriate for the current location of the user.
 
 ## Download the App!
 
@@ -15,7 +15,9 @@ Download the app via the [Google Play store](https://play.google.com/store/apps/
 See the [Release Notes](https://github.com/CUTR-at-USF/OpenTripPlanner-for-Android/wiki/Release-Notes) for version details.
 
 ## Current Features
+
 <img src="https://github.com/CUTR-at-USF/OpenTripPlanner-for-Android/wiki/DeviceArt1-cropped.png" width="338" height="525" align=right />
+
 * Plan trips via bus, bike, and walk that are linked together (i.e., multi-modal trips)
 * Draggable markers for start/end locations
 * Sliding panel for trip options, including bike options (called "Bike triangle" on the OTP website), allowing custom bike trips to balance how quick, flat, and "bike-friendly" trip results are
@@ -38,7 +40,7 @@ See the [Release Notes](https://github.com/CUTR-at-USF/OpenTripPlanner-for-Andro
 See our ["Issues" page](https://github.com/CUTR-at-USF/OpenTripPlanner-for-Android/issues?page=1&state=open) for a full list of planned features, which are labeled with an "Enhancements" tag.
 
 ## Presentations
-Check out a [presentation](https://docs.google.com/leaf?id=0B8oU647elPShNWI2NDA4NzEtMjNmZC00MTczLTg4YTAtZWExMzMwNmU0NTU3&hl=en_US&pli=1) about this app from the 2011 OpenTripPlanner Workshop in Portland, Oregon (starting on slide 33).
+Check out a [presentation](https://drive.google.com/file/d/0B8oU647elPShNWI2NDA4NzEtMjNmZC00MTczLTg4YTAtZWExMzMwNmU0NTU3/view?ddrp=1&hl=en_US&pli=1) about this app from the 2011 OpenTripPlanner Workshop in Portland, Oregon (starting on slide 33).
 
 ## Adding your region to OTP Android
 
